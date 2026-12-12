@@ -1,0 +1,237 @@
+:root {
+  /* Paleta clásica Windows 95 */
+  --w95-escritorio: #008080;       /* Verde azulado clásico de escritorio W95 */
+  --w95-gris-base: #c0c0c0;        /* Gris ventana principal */
+  --w95-gris-claro: #dfdfdf;       /* Luz media del bisel */
+  --w95-blanco: #ffffff;           /* Luz máxima del bisel superior/izquierdo */
+  --w95-gris-oscuro: #808080;      /* Sombra media del bisel */
+  --w95-negro: #000000;            /* Sombra profunda y bordes */
+  --w95-azul-titulo: #000080;      /* Barra de título activa */
+  --w95-azul-titulo-fin: #1084d0;  /* Extremo para degradados tramados */
+  --w95-texto: #000000;
+  --w95-texto-inverso: #ffffff;
+
+  /* Acentos andaluces / juego compatibles con paleta retro */
+  --shif-verde-oscuro: #005a24;
+  --shif-verde-medio: #008a38;
+  --shif-verde-claro: #38b864;
+  --shif-albero: #d8a848;
+}
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #080a09;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: "MS Sans Serif", "Tahoma", "Pixelated MS Sans Serif", sans-serif;
+  font-size: 12px;
+  color: var(--w95-texto);
+}
+
+/* Lienzo maestro 4:3 (800x600) escalado proporcionalmente a la ventana */
+.pantalla-800x600 {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  flex-shrink: 0;
+  transform-origin: center center;
+  background-color: var(--w95-escritorio);
+  overflow: hidden;
+  border: 2px solid var(--w95-negro);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.9);
+}
+
+/* Capa de contenido interno */
+.capa-contenido {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+}
+
+/* =========================================================
+   SISTEMA DE TRAMADO DE PÍXELES (DITHERING RETRO)
+   ========================================================= */
+
+/* 1. Tramado global sutil estilo monitor SVGA / PC Fútbol 5 */
+.filtro-dithering-global {
+  position: absolute;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image:
+    linear-gradient(45deg, #000000 25%, transparent 25%),
+    linear-gradient(-45deg, #000000 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #000000 75%),
+    linear-gradient(-45deg, transparent 75%, #000000 75%);
+  background-size: 2px 2px;
+  background-position: 0 0, 0 1px, 1px -1px, -1px 0;
+  mix-blend-mode: overlay;
+}
+
+/* 2. Patrones de tramado puro entre 2 colores (checkerboard 50% / 25% / 75%) */
+.trama-50 {
+  background-image:
+    linear-gradient(45deg, var(--trama-color-b) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--trama-color-b) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--trama-color-b) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--trama-color-b) 75%);
+  background-color: var(--trama-color-a);
+  background-size: 2px 2px;
+  background-position: 0 0, 0 1px, 1px -1px, -1px 0;
+}
+
+/* =========================================================
+   BISELES Y ELEMENTOS ESTILO WINDOWS 95
+   ========================================================= */
+
+.w95-ventana {
+  background-color: var(--w95-gris-base);
+  border-top: 2px solid var(--w95-blanco);
+  border-left: 2px solid var(--w95-blanco);
+  border-right: 2px solid var(--w95-negro);
+  border-bottom: 2px solid var(--w95-negro);
+  box-shadow:
+    inset 1px 1px 0 var(--w95-gris-claro),
+    inset -1px -1px 0 var(--w95-gris-oscuro);
+  padding: 2px;
+}
+
+.w95-panel-hundido {
+  background-color: var(--w95-gris-base);
+  border-top: 2px solid var(--w95-gris-oscuro);
+  border-left: 2px solid var(--w95-gris-oscuro);
+  border-right: 2px solid var(--w95-blanco);
+  border-bottom: 2px solid var(--w95-blanco);
+  box-shadow:
+    inset 1px 1px 0 var(--w95-negro),
+    inset -1px -1px 0 var(--w95-gris-claro);
+}
+
+.w95-barra-titulo {
+  height: 20px;
+  padding: 2px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--w95-texto-inverso);
+  font-weight: bold;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+  background-color: var(--w95-azul-titulo);
+}
+
+
+/* =========================================================
+   PANTALLA DE CARGA ERRÁTICA, INTRO Y DESTELLO
+   ========================================================= */
+
+.capa-intro {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.video-intro-shif {
+  position: absolute;
+  inset: 0;
+  width: 800px;
+  height: 600px;
+  object-fit: cover;
+  z-index: 5;
+}
+
+.frame-logo-final {
+  position: absolute;
+  inset: 0;
+  width: 800px;
+  height: 600px;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 8;
+}
+
+/* Pantalla blanca sólida brillante que entra 1.5s antes del final */
+.velo-blanco-brillante {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  background-color: #ffffff;
+}
+
+/* Canvas de deconstrucción pixelada rápida del velo blanco */
+.deconstruccion-pixeles {
+  position: absolute;
+  inset: 0;
+  width: 800px;
+  height: 600px;
+  z-index: 22;
+  pointer-events: none;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes destelloSaliente {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1.6);
+  }
+  45% {
+    opacity: 0.95;
+    transform: scale(1.25);
+    filter: brightness(1.3);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.85);
+    filter: brightness(1);
+  }
+}
+
+/* Botón clásico W95/W98 para EMPEZAR */
+.w95-boton {
+  background-color: var(--w95-gris-base);
+  color: var(--w95-texto);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 18px;
+  cursor: pointer;
+  border-top: 2px solid var(--w95-blanco);
+  border-left: 2px solid var(--w95-blanco);
+  border-right: 2px solid var(--w95-negro);
+  border-bottom: 2px solid var(--w95-negro);
+  box-shadow:
+    inset 1px 1px 0 var(--w95-gris-claro),
+    inset -1px -1px 0 var(--w95-gris-oscuro);
+}
+
+.w95-boton:active {
+  border-top: 2px solid var(--w95-negro);
+  border-left: 2px solid var(--w95-negro);
+  border-right: 2px solid var(--w95-blanco);
+  border-bottom: 2px solid var(--w95-blanco);
+  box-shadow:
+    inset 1px 1px 0 var(--w95-gris-oscuro),
+    inset -1px -1px 0 var(--w95-gris-claro);
+  padding: 6px 17px 4px 19px;
+}

@@ -1,0 +1,42 @@
+import React, { useEffect, useState } from "react";
+
+interface Pantalla43Props {
+  children: React.ReactNode;
+  fondoColor?: string;
+}
+
+const ANCHO_BASE = 800;
+const ALTO_BASE = 600;
+
+export const Pantalla43: React.FC<Pantalla43Props> = ({
+  children,
+  fondoColor = "#008080",
+}) => {
+  const [escala, setEscala] = useState<number>(1);
+
+  useEffect(() => {
+    const actualizarEscala = () => {
+      const factorAncho = window.innerWidth / ANCHO_BASE;
+      const factorAlto = window.innerHeight / ALTO_BASE;
+      setEscala(Math.min(factorAncho, factorAlto));
+    };
+
+    actualizarEscala();
+    window.addEventListener("resize", actualizarEscala);
+    return () => window.removeEventListener("resize", actualizarEscala);
+  }, []);
+
+  return (
+    <main
+      className="pantalla-800x600"
+      style={{
+        backgroundColor: fondoColor,
+        transform: `scale(${escala})`,
+      }}
+    >
+      <div className="capa-contenido">{children}</div>
+      {/* Capa superior de tramado retro */}
+      <div className="filtro-dithering-global" aria-hidden="true" />
+    </main>
+  );
+};
