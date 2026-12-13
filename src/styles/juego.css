@@ -67,13 +67,13 @@ body,
    SISTEMA DE TRAMADO DE PÍXELES (DITHERING RETRO)
    ========================================================= */
 
-/* 1. Tramado global sutil estilo monitor SVGA / PC Fútbol 5 */
+/* Tramado global retro sobre la pantalla 800x600 */
 .filtro-dithering-global {
   position: absolute;
   inset: 0;
   z-index: 90;
   pointer-events: none;
-  opacity: 0.16;
+  opacity: 0.2;
   background-image:
     linear-gradient(45deg, #000000 25%, transparent 25%),
     linear-gradient(-45deg, #000000 25%, transparent 25%),
@@ -81,7 +81,23 @@ body,
     linear-gradient(-45deg, transparent 75%, #000000 75%);
   background-size: 2px 2px;
   background-position: 0 0, 0 1px, 1px -1px, -1px 0;
-  mix-blend-mode: overlay;
+  mix-blend-mode: multiply;
+}
+
+/* Base para imágenes superpuestas en la interfaz */
+.imagen-superpuesta-retro {
+  position: relative;
+  display: inline-block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.imagen-superpuesta-retro img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
 /* 2. Patrones de tramado puro entre 2 colores (checkerboard 50% / 25% / 75%) */

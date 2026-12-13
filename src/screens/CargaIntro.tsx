@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { DegradadoTramado } from "../components/DegradadoTramado";
 import { DeconstruccionBlanco } from "../components/DeconstruccionBlanco";
+import { MenuPrincipal } from "./MenuPrincipal";
 
 type FaseIntro =
   | "cargando"
@@ -93,7 +94,6 @@ export const CargaIntro: React.FC = () => {
         const duracionFade = 1.5;
 
         if (restante <= duracionFade) {
-          // Curva suave pero asegurando que alcance 1.0 justo al llegar al final
           const ratio = 1 - Math.max(0, Math.min(1, restante / duracionFade));
           setOpacidadBlanco(Math.min(1, ratio * 1.15));
         } else {
@@ -142,20 +142,28 @@ export const CargaIntro: React.FC = () => {
   const totalSegmentos = 24;
   const segmentosActivos = Math.round((progreso / 100) * totalSegmentos);
 
+  const mostrarMenuDebajo =
+    fase === "reproduciendo" ||
+    fase === "deconstruccion" ||
+    fase === "titulo_fijo";
+
   return (
     <div className="capa-intro">
-      {/* Fondo base listo para cuando aparezca el frame del título */}
-      {(fase === "reproduciendo" ||
-        fase === "deconstruccion" ||
-        fase === "titulo_fijo") && (
-        <DegradadoTramado
-          colores={["#004d40", "#008080", "#00662b", "#002e12"]}
-          direccion="vertical"
-          ancho={800}
-          alto={600}
-          escalaPixel={2}
-          style={{ position: "absolute", inset: 0, zIndex: 1 }}
-        />
+      {/* Menú principal ya montado por debajo para que el mosaico esté vivo sin retraso */}
+      {mostrarMenuDebajo && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            zIndex: fase === "titulo_fijo" ? 6 : 2,
+          }}
+        >
+          <MenuPrincipal
+            onSeleccionarOpcion={(op) => {
+              console.log("Opción pulsada en menú:", op);
+            }}
+          />
+        </div>
       )}
 
       {/* Ventana de carga inicial + botón EMPEZAR */}
@@ -265,15 +273,7 @@ export const CargaIntro: React.FC = () => {
           playsInline
           preload="auto"
           onEnded={handleFinVideo}
-        />
-      )}
-
-      {/* Frame final del título colocado tras la deconstrucción */}
-      {(fase === "deconstruccion" || fase === "titulo_fijo") && (
-        <img
-          src="/img/ui/frame_logo.png"
-          alt="Sevilla Hispalis Imperial Fútbol"
-          className="frame-logo-final"
+          style={{ zIndex: 5 }}
         />
       )}
 
