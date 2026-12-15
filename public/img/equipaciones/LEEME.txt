@@ -1,0 +1,2 @@
+Coloca aquí los sprites/gráficos PNG de equipaciones por club ([slug].png).
+Si no existe el PNG, el visor dibujará automáticamente camiseta, pantalón y medias usando colores_hex.

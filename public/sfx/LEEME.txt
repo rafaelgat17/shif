@@ -1,0 +1,1 @@
+Coloca aquí tus efectos de sonido retro (.wav / .ogg), por ejemplo: click.wav, gol.wav, pitido.wav.

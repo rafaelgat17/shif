@@ -7,8 +7,9 @@ interface ImagenRetroProps {
   ancho: number;
   alto: number;
   escalaPixel?: number;
-  intensidadTrama?: number; // 0 a 1 (ej: 0.18 para sutil, 0.45 para marcado)
+  intensidadTrama?: number;
   colorTrama?: string;
+  brilloMetalico?: boolean;
   className?: string;
   style?: React.CSSProperties;
 }
@@ -21,6 +22,7 @@ export const ImagenRetro: React.FC<ImagenRetroProps> = ({
   escalaPixel = 2,
   intensidadTrama = 0.22,
   colorTrama = "#000000",
+  brilloMetalico = false,
   className,
   style,
 }) => {
@@ -36,6 +38,7 @@ export const ImagenRetro: React.FC<ImagenRetroProps> = ({
       <img
         src={src}
         alt={alt}
+        draggable={false}
         style={{
           width: `${ancho}px`,
           height: `${alto}px`,
@@ -43,10 +46,27 @@ export const ImagenRetro: React.FC<ImagenRetroProps> = ({
         }}
       />
 
+      {brilloMetalico && (
+        <div
+          aria-hidden="true"
+          className="logo-destello-metalico"
+          style={{
+            WebkitMaskImage: `url(${src})`,
+            maskImage: `url(${src})`,
+            WebkitMaskSize: "contain",
+            maskSize: "contain",
+            WebkitMaskRepeat: "no-repeat",
+            maskRepeat: "no-repeat",
+            WebkitMaskPosition: "center",
+            maskPosition: "center",
+          }}
+        />
+      )}
+
       {intensidadTrama > 0 && (
         <DegradadoTramado
-          colores={[colorTrama, "transparent"]}
-          direccion="horizontal"
+          colores={[colorTrama, "transparent", colorTrama]}
+          direccion="vertical"
           ancho={ancho}
           alto={alto}
           escalaPixel={escalaPixel}

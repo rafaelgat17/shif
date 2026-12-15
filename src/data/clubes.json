@@ -1,0 +1,27 @@
+[
+  {
+    "club_key": "CD Cabecense",
+    "nombre_oficial_completo": "Club Deportivo Cabecense",
+    "municipio": "Las Cabezas De San Juan",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "ano_fundacion": 1942,
+    "presidente": "Álvaro Raya Gómez",
+    "estadio": {
+      "nombre": "Estadio Municipal Carlos Marchena",
+      "direccion": "• Calle Pepillo Salvador, s/n, C.P. 41730, Las Cabezas de San Juan, Sevilla",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_equipacion": "Negro y Rojo",
+    "colores_hex": {
+      "camiseta_principal": "#BE0C1B",
+      "camiseta_secundario": "#111111",
+      "pantalon": "#111111",
+      "medias": "#BE0C1B"
+    },
+    "equipador": "Kappa",
+    "estado": "Activo",
+    "estrellas": 2.5
+  }
+]

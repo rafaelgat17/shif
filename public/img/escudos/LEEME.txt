@@ -1,0 +1,3 @@
+Coloca aquí los escudos PNG de cada club nombrados con su slug normalizado:
+Ejemplo: "CD Cabecense" -> cd_cabecense.png
+Si el archivo no existe, el juego mostrará un marco placeholder W95 indicando la ruta esperada.

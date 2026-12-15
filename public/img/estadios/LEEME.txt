@@ -1,0 +1,2 @@
+Coloca aquí las ilustraciones pixel/retro PNG de cada estadio ([slug].png).
+Si no existe el PNG, se mostrará el marco placeholder retro con los datos del estadio.
