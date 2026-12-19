@@ -16,35 +16,31 @@ interface CargaIntroProps {
   opciones: OpcionesSistema;
   onActualizarOpciones: (nuevas: OpcionesSistema) => void;
   onIniciarPartida: (partida: PartidaGuardada) => void;
+  onCambioEstadoMenuListo?: (listo: boolean) => void;
   saltarIntroDirecto?: boolean;
 }
-
-const MENSAJES_CARGA = [
-  "INICIALIZANDO SUBSISTEMA HISPALIS 5.0...",
-  "VERIFICANDO DIRECTDRAW 800x600x16bpp...",
-  "CARGANDO PALETA BAYER & ESCUDOS DE SEVILLA...",
-  "MONTANDO ARCHIVOS DE LIGA Y ESTADIOS...",
-  "SINTETIZADOR SOUNDBLASTER FM LISTO...",
-  "SISTEMA VERIFICADO. PULSA EMPEZAR.",
-];
 
 export const CargaIntro: React.FC<CargaIntroProps> = ({
   opciones,
   onActualizarOpciones,
   onIniciarPartida,
+  onCambioEstadoMenuListo,
   saltarIntroDirecto = false,
 }) => {
   const [fase, setFase] = useState<FaseIntro>(
     saltarIntroDirecto ? "titulo_fijo" : "cargando"
   );
   const [progreso, setProgreso] = useState<number>(saltarIntroDirecto ? 100 : 0);
-  const [indiceMensaje, setIndiceMensaje] = useState<number>(0);
   const [opacidadBlanco, setOpacidadBlanco] = useState<number>(0);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const rafRef = useRef<number | null>(null);
 
-  // 1. Subida errática de la barra de carga inicial estilo PC años 2000
+  useEffect(() => {
+    onCambioEstadoMenuListo?.(fase === "titulo_fijo");
+  }, [fase, onCambioEstadoMenuListo]);
+
+  // 1. Subida errática de la barra de carga inicial
   useEffect(() => {
     if (fase !== "cargando") return;
 
@@ -57,7 +53,6 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
 
       if (actual >= 100) {
         setProgreso(100);
-        setIndiceMensaje(MENSAJES_CARGA.length - 1);
         timeoutId = window.setTimeout(() => {
           if (!cancelado) setFase("listo");
         }, 220);
@@ -81,12 +76,6 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
 
       actual = Math.max(0, Math.min(100, actual + delta));
       setProgreso(actual);
-
-      const nuevoMsg = Math.min(
-        MENSAJES_CARGA.length - 2,
-        Math.floor((actual / 100) * (MENSAJES_CARGA.length - 1))
-      );
-      setIndiceMensaje(nuevoMsg);
 
       timeoutId = window.setTimeout(pasoErratico, espera);
     };
@@ -240,44 +229,11 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
                 style={{ position: "absolute", inset: 0, zIndex: 0 }}
               />
               <span style={{ position: "relative", zIndex: 1 }}>
-                SHIF — Asistente de Arranque (v5.0)
+                SHIF — Cargando...
               </span>
             </div>
 
-            <div style={{ padding: "12px" }}>
-              {/* Comprobación estilo BIOS / DirectX años 2000 */}
-              <div
-                className="w95-panel-hundido"
-                style={{
-                  backgroundColor: "#04160b",
-                  color: "#9dffbe",
-                  fontFamily: "Consolas, monospace",
-                  fontSize: "10px",
-                  padding: "8px",
-                  marginBottom: "10px",
-                  lineHeight: "1.55",
-                }}
-              >
-                <div>SEVILLA HISPALIS IMPERIAL FÚTBOL [EDICIÓN 2000]</div>
-                <div>VIDEO: 800x600 4:3 • TRAMADO BAYER 4x4</div>
-                <div>AUDIO: SYNTH SOUNDBLASTER WEB-FM [OK]</div>
-                <div>BASE DE DATOS: LIGA HISPALENSE (6 CLUBES) [OK]</div>
-              </div>
-
-              <div
-                style={{
-                  marginBottom: "6px",
-                  fontSize: "11px",
-                  minHeight: "16px",
-                  whiteSpace: "nowrap",
-                  overflow: "hidden",
-                  textOverflow: "ellipsis",
-                  fontWeight: "bold",
-                }}
-              >
-                {MENSAJES_CARGA[indiceMensaje]}
-              </div>
-
+            <div style={{ padding: "14px" }}>
               <div
                 className="w95-panel-hundido"
                 style={{
@@ -304,7 +260,7 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
 
               <div
                 style={{
-                  marginTop: "8px",
+                  marginTop: "10px",
                   display: "flex",
                   justifyContent: "space-between",
                   alignItems: "center",
@@ -312,7 +268,7 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
                 }}
               >
                 <span style={{ fontSize: "11px", fontWeight: "bold" }}>
-                  {progreso}% COMPLETADO
+                  {progreso}%
                 </span>
 
                 {fase === "listo" && (
@@ -332,7 +288,7 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
                       className="w95-boton w95-boton-verde"
                       onClick={handleEmpezar}
                     >
-                      EMPEZAR »
+                      EMPEZAR
                     </button>
                   </div>
                 )}

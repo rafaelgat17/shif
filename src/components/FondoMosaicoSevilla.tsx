@@ -1,4 +1,5 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useMemo, useState } from "react";
+import { DegradadoTramado } from "./DegradadoTramado";
 
 interface FondoMosaicoSevillaProps {
   tamanoTile?: number;
@@ -14,27 +15,65 @@ interface FondoMosaicoSevillaProps {
   cursorNormalizado?: { x: number; y: number };
 }
 
-// Matriz Bayer 4x4 precalculada para patrón rápido de 8x8 píxeles (con escala 2x)
-const BAYER_4X4 = [
-  [0, 8, 2, 10],
-  [12, 4, 14, 6],
-  [3, 11, 1, 9],
-  [15, 7, 13, 5],
-];
+const cachePatronesMosaico = new Map<string, string>();
 
-interface MotaAtmosfera {
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-  tamano: number;
-  alfa: number;
-  esOro: boolean;
+function hornearPatronTablero2x2(
+  imgClaro: HTMLImageElement,
+  imgOscuro: HTMLImageElement,
+  tamanoTile: number,
+  desenfoquePx: number
+): string {
+  const ciclo = tamanoTile * 2;
+
+  // Lienzo con margen extra (4x4 baldosas) para recortar el centro 2x2 sin bordes difuminados
+  const lienzoConMargen = document.createElement("canvas");
+  lienzoConMargen.width = tamanoTile * 4;
+  lienzoConMargen.height = tamanoTile * 4;
+  const ctxMargen = lienzoConMargen.getContext("2d");
+  if (!ctxMargen) return "";
+
+  if (desenfoquePx > 0) {
+    ctxMargen.filter = `blur(${desenfoquePx}px)`;
+  }
+
+  for (let fila = 0; fila < 4; fila++) {
+    for (let col = 0; col < 4; col++) {
+      const esClaro = (fila + col) % 2 === 0;
+      const img = esClaro ? imgClaro : imgOscuro;
+      ctxMargen.drawImage(
+        img,
+        col * tamanoTile,
+        fila * tamanoTile,
+        tamanoTile,
+        tamanoTile
+      );
+    }
+  }
+  ctxMargen.filter = "none";
+
+  const salida = document.createElement("canvas");
+  salida.width = ciclo;
+  salida.height = ciclo;
+  const ctxSalida = salida.getContext("2d");
+  if (!ctxSalida) return "";
+
+  ctxSalida.drawImage(
+    lienzoConMargen,
+    tamanoTile,
+    tamanoTile,
+    ciclo,
+    ciclo,
+    0,
+    0,
+    ciclo,
+    ciclo
+  );
+
+  return salida.toDataURL("image/png");
 }
 
 export const FondoMosaicoSevilla: React.FC<FondoMosaicoSevillaProps> = ({
   tamanoTile = 100,
-  filas = 6,
   duracionSegundos = 26,
   tileClaroSrc = "/img/ui/tile_sevilla_claro.png",
   tileOscuroSrc = "/img/ui/tile_sevilla_oscuro.png",
@@ -45,92 +84,22 @@ export const FondoMosaicoSevilla: React.FC<FondoMosaicoSevillaProps> = ({
   pausado = false,
   cursorNormalizado,
 }) => {
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const cursorRef = useRef<{ x: number; y: number }>({ x: 0.5, y: 0.5 });
+  const clavePatron = `${tileClaroSrc}|${tileOscuroSrc}|${tamanoTile}|${desenfoquePx}`;
+  const [patronGenerado, setPatronGenerado] = useState<{
+    clave: string;
+    url: string;
+  } | null>(null);
+
+  const patronUrl =
+    cachePatronesMosaico.get(clavePatron) ??
+    (patronGenerado?.clave === clavePatron ? patronGenerado.url : "");
 
   useEffect(() => {
-    if (cursorNormalizado) {
-      cursorRef.current = cursorNormalizado;
+    if (cachePatronesMosaico.has(clavePatron)) {
+      return;
     }
-  }, [cursorNormalizado]);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    canvas.width = 800;
-    canvas.height = 600;
-    const ctx = canvas.getContext("2d", { alpha: false });
-    if (!ctx) return;
 
     let cancelado = false;
-    let rafId: number | null = null;
-    let patronParA: CanvasPattern | null = null;
-    let patronParB: CanvasPattern | null = null;
-    let patronDither: CanvasPattern | null = null;
-    let fondoBase: HTMLCanvasElement | null = null;
-
-    // 1. Pre-renderizar el fondo verde degradado tramado una sola vez
-    const crearFondoBase = () => {
-      const off = document.createElement("canvas");
-      off.width = 800;
-      off.height = 600;
-      const octx = off.getContext("2d");
-      if (!octx) return null;
-
-      const grad = octx.createLinearGradient(0, 0, 0, 600);
-      grad.addColorStop(0, "#007a33");
-      grad.addColorStop(0.5, "#005623");
-      grad.addColorStop(1, "#002e12");
-      octx.fillStyle = grad;
-      octx.fillRect(0, 0, 800, 600);
-
-      // Viñeta suave de estadio nocturno
-      const rad = octx.createRadialGradient(400, 210, 60, 400, 300, 520);
-      rad.addColorStop(0, "rgba(72, 224, 130, 0.14)");
-      rad.addColorStop(0.65, "rgba(0, 0, 0, 0)");
-      rad.addColorStop(1, "rgba(0, 12, 5, 0.55)");
-      octx.fillStyle = rad;
-      octx.fillRect(0, 0, 800, 600);
-
-      return off;
-    };
-
-    // 2. Pre-renderizar patrón Bayer 4x4 miniatura
-    const crearPatronDither = () => {
-      const s = Math.max(1, escalaPixelDithering);
-      const pCanvas = document.createElement("canvas");
-      pCanvas.width = 4 * s;
-      pCanvas.height = 4 * s;
-      const pctx = pCanvas.getContext("2d");
-      if (!pctx) return null;
-
-      for (let y = 0; y < 4; y++) {
-        for (let x = 0; x < 4; x++) {
-          const val = BAYER_4X4[y][x] / 16;
-          if (val < 0.5) {
-            pctx.fillStyle = `rgba(0, 32, 12, ${0.42 * (1 - val * 1.4)})`;
-            pctx.fillRect(x * s, y * s, s, s);
-          }
-        }
-      }
-      return ctx.createPattern(pCanvas, "repeat");
-    };
-
-    fondoBase = crearFondoBase();
-    patronDither = crearPatronDither();
-
-    // 3. Partículas ambientales (chispas de albero dorado y verde estadio)
-    const motas: MotaAtmosfera[] = Array.from({ length: 24 }, (_, idx) => ({
-      x: (idx * 73) % 800,
-      y: (idx * 137) % 600,
-      vx: ((idx % 5) - 2) * 0.14 + 0.08,
-      vy: -0.18 - (idx % 4) * 0.08,
-      tamano: idx % 3 === 0 ? 3 : 2,
-      alfa: 0.25 + (idx % 5) * 0.08,
-      esOro: idx % 3 === 0,
-    }));
-
-    // 4. Cargar las dos baldosas y hornear el desenfoque UNA sola vez en offscreen
     const imgClaro = new Image();
     const imgOscuro = new Image();
     let cargadas = 0;
@@ -138,25 +107,18 @@ export const FondoMosaicoSevilla: React.FC<FondoMosaicoSevillaProps> = ({
     const alCargar = () => {
       cargadas += 1;
       if (cargadas < 2 || cancelado) return;
-
-      const hornearPar = (primero: HTMLImageElement, segundo: HTMLImageElement) => {
-        const par = document.createElement("canvas");
-        par.width = tamanoTile * 2;
-        par.height = tamanoTile;
-        const pctx = par.getContext("2d");
-        if (!pctx) return null;
-
-        if (desenfoquePx > 0) {
-          pctx.filter = `blur(${desenfoquePx}px)`;
+      const url = hornearPatronTablero2x2(
+        imgClaro,
+        imgOscuro,
+        tamanoTile,
+        desenfoquePx
+      );
+      if (url) {
+        cachePatronesMosaico.set(clavePatron, url);
+        if (!cancelado) {
+          setPatronGenerado({ clave: clavePatron, url });
         }
-        pctx.drawImage(primero, 0, 0, tamanoTile, tamanoTile);
-        pctx.drawImage(segundo, tamanoTile, 0, tamanoTile, tamanoTile);
-        pctx.filter = "none";
-        return ctx.createPattern(par, "repeat");
-      };
-
-      patronParA = hornearPar(imgClaro, imgOscuro);
-      patronParB = hornearPar(imgOscuro, imgClaro);
+      }
     };
 
     imgClaro.onload = alCargar;
@@ -164,152 +126,151 @@ export const FondoMosaicoSevilla: React.FC<FondoMosaicoSevillaProps> = ({
     imgClaro.src = tileClaroSrc;
     imgOscuro.src = tileOscuroSrc;
 
-    const anchoCiclo = tamanoTile * 2;
-    const velocidadPxMs = anchoCiclo / (duracionSegundos * 1000);
-    let ultimoTiempo = performance.now();
-    let tiempoAcumulado = 0;
-
-    const dibujarFrame = (ahora: number) => {
-      if (cancelado) return;
-
-      const dt = Math.min(64, Math.max(0, ahora - ultimoTiempo));
-      ultimoTiempo = ahora;
-      if (!pausado) {
-        tiempoAcumulado += dt;
-      }
-
-      // Fondo degradado pre-renderizado
-      if (fondoBase) {
-        ctx.drawImage(fondoBase, 0, 0);
-      } else {
-        ctx.fillStyle = "#005a24";
-        ctx.fillRect(0, 0, 800, 600);
-      }
-
-      // Parallax sutil del ratón sobre el mosaico
-      const parallaxX = (cursorRef.current.x - 0.5) * 14;
-      const parallaxY = (cursorRef.current.y - 0.5) * 8;
-
-      // Mosaico en filas alternas con solo 6 fillRects
-      if (patronParA && patronParB) {
-        ctx.save();
-        ctx.globalAlpha = opacidadMosaico;
-        const desplazamiento = (tiempoAcumulado * velocidadPxMs) % anchoCiclo;
-
-        for (let r = 0; r < filas; r++) {
-          const vaDerecha = r % 2 === 0;
-          const patron = vaDerecha ? patronParA : patronParB;
-          const offsetX =
-            (vaDerecha ? desplazamiento - anchoCiclo : -desplazamiento) +
-            parallaxX * (vaDerecha ? 1 : 0.7);
-          const y0 = r * tamanoTile + parallaxY * 0.4;
-
-          ctx.save();
-          ctx.translate(offsetX, y0);
-          ctx.fillStyle = patron;
-          ctx.fillRect(-offsetX, -4, 800 + Math.abs(parallaxX) + 8, tamanoTile + 8);
-          ctx.restore();
-        }
-        ctx.restore();
-      }
-
-      // Haces de focos de estadio retro cruzando suavemente
-      const tSeg = tiempoAcumulado * 0.001;
-      const foco1X = 210 + Math.sin(tSeg * 0.45) * 120;
-      const foco2X = 590 + Math.cos(tSeg * 0.38) * 120;
-
-      ctx.save();
-      const gradFoco1 = ctx.createLinearGradient(foco1X, 0, foco1X + 160, 600);
-      gradFoco1.addColorStop(0, "rgba(180, 255, 210, 0.08)");
-      gradFoco1.addColorStop(0.6, "rgba(180, 255, 210, 0.02)");
-      gradFoco1.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = gradFoco1;
-      ctx.beginPath();
-      ctx.moveTo(foco1X - 40, 0);
-      ctx.lineTo(foco1X + 90, 0);
-      ctx.lineTo(foco1X + 270, 600);
-      ctx.lineTo(foco1X - 110, 600);
-      ctx.closePath();
-      ctx.fill();
-
-      const gradFoco2 = ctx.createLinearGradient(foco2X, 0, foco2X - 140, 600);
-      gradFoco2.addColorStop(0, "rgba(216, 168, 72, 0.06)");
-      gradFoco2.addColorStop(0.6, "rgba(216, 168, 72, 0.015)");
-      gradFoco2.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = gradFoco2;
-      ctx.beginPath();
-      ctx.moveTo(foco2X - 80, 0);
-      ctx.lineTo(foco2X + 50, 0);
-      ctx.lineTo(foco2X + 100, 600);
-      ctx.lineTo(foco2X - 250, 600);
-      ctx.closePath();
-      ctx.fill();
-      ctx.restore();
-
-      // Partículas pixeladas de albero y césped flotando
-      for (let i = 0; i < motas.length; i++) {
-        const m = motas[i];
-        if (!pausado) {
-          m.x += m.vx * (dt / 16);
-          m.y += m.vy * (dt / 16);
-          if (m.y < -6) m.y = 604;
-          if (m.x < -6) m.x = 804;
-          if (m.x > 806) m.x = -4;
-        }
-        ctx.fillStyle = m.esOro
-          ? `rgba(244, 208, 110, ${m.alfa})`
-          : `rgba(145, 255, 190, ${m.alfa})`;
-        ctx.fillRect(Math.round(m.x), Math.round(m.y), m.tamano, m.tamano);
-      }
-
-      // Tramado Bayer ordenado sobre toda la escena
-      if (intensidadDithering > 0 && patronDither) {
-        ctx.save();
-        ctx.globalAlpha = intensidadDithering;
-        ctx.fillStyle = patronDither;
-        ctx.fillRect(0, 0, 800, 600);
-        ctx.restore();
-      }
-
-      if (!pausado) {
-        rafId = window.requestAnimationFrame(dibujarFrame);
-      }
-    };
-
-    rafId = window.requestAnimationFrame(dibujarFrame);
-
     return () => {
       cancelado = true;
-      if (rafId !== null) {
-        window.cancelAnimationFrame(rafId);
-      }
     };
-  }, [
-    tamanoTile,
-    filas,
-    duracionSegundos,
-    tileClaroSrc,
-    tileOscuroSrc,
-    opacidadMosaico,
-    desenfoquePx,
-    intensidadDithering,
-    escalaPixelDithering,
-    pausado,
-  ]);
+  }, [clavePatron, tamanoTile, desenfoquePx, tileClaroSrc, tileOscuroSrc]);
+
+  const cicloPx = tamanoTile * 2;
+  // Velocidad diagonal suave y constante en bucle
+  const duracionCicloSeg = Math.max(8, Math.round(duracionSegundos * 0.62));
+
+  const desplazamientoParallax = useMemo(() => {
+    const cx = cursorNormalizado?.x ?? 0.5;
+    const cy = cursorNormalizado?.y ?? 0.5;
+    return {
+      x: (cx - 0.5) * -12,
+      y: (cy - 0.5) * -8,
+    };
+  }, [cursorNormalizado?.x, cursorNormalizado?.y]);
+
+  const keyframesCss = useMemo(
+    () => `
+      @keyframes shifMosaicoDiagonalPerspectiva {
+        0% {
+          transform: translate3d(0px, 0px, 0px);
+        }
+        100% {
+          transform: translate3d(-${cicloPx}px, ${cicloPx}px, 0px);
+        }
+      }
+    `,
+    [cicloPx]
+  );
 
   return (
-    <canvas
-      ref={canvasRef}
+    <div
       aria-hidden="true"
       style={{
         position: "absolute",
         inset: 0,
         width: "800px",
         height: "600px",
+        overflow: "hidden",
         zIndex: 1,
         pointerEvents: "none",
-        display: "block",
+        backgroundColor: "#003d18",
       }}
-    />
+    >
+      <style>{keyframesCss}</style>
+
+      {/* Fondo base verde andaluz con degradado diagonal tramado */}
+      <DegradadoTramado
+        colores={["#00240f", "#005623", "#007a33"]}
+        direccion="vertical"
+        ancho={800}
+        alto={600}
+        escalaPixel={2}
+        style={{
+          position: "absolute",
+          inset: 0,
+          zIndex: 0,
+          opacity: 0.9,
+        }}
+      />
+
+      {/* Escenario CSS 3D: la esquina inferior izquierda se acerca y el fondo se aleja hacia la esquina superior derecha */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          zIndex: 1,
+          perspective: "520px",
+          perspectiveOrigin: "78% 20%",
+          overflow: "hidden",
+          opacity: opacidadMosaico,
+        }}
+      >
+        <div
+          style={{
+            position: "absolute",
+            left: "50%",
+            top: "50%",
+            width: "3000px",
+            height: "3000px",
+            transformStyle: "preserve-3d",
+            transform: `translate3d(calc(-50% + ${desplazamientoParallax.x}px), calc(-50% + ${desplazamientoParallax.y}px), 0px) rotateX(22deg) rotateY(20deg) scale(1.16)`,
+            transformOrigin: "center center",
+            willChange: "transform",
+          }}
+        >
+          <div
+            style={{
+              position: "absolute",
+              top: `-${cicloPx}px`,
+              left: 0,
+              width: `calc(100% + ${cicloPx}px)`,
+              height: `calc(100% + ${cicloPx}px)`,
+              backgroundImage: patronUrl ? `url("${patronUrl}")` : "none",
+              backgroundRepeat: "repeat",
+              backgroundSize: `${cicloPx}px ${cicloPx}px`,
+              animation: `shifMosaicoDiagonalPerspectiva ${duracionCicloSeg}s linear 0s infinite`,
+              animationPlayState: pausado ? "paused" : "running",
+              willChange: "transform",
+            }}
+          />
+        </div>
+      </div>
+
+      {/* Profundidad atmosférica: más nítido y luminoso abajo-izquierda, más profundo arriba-derecha */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          zIndex: 2,
+          background:
+            "linear-gradient(215deg, rgba(0, 26, 11, 0.56) 0%, rgba(0, 44, 18, 0.24) 48%, rgba(25, 145, 72, 0.06) 100%)",
+        }}
+      />
+
+      {/* Viñeta suave para mantener máxima legibilidad del logo y los botones del menú */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          zIndex: 3,
+          background:
+            "radial-gradient(ellipse at 50% 48%, rgba(0, 0, 0, 0) 38%, rgba(0, 14, 6, 0.42) 100%)",
+        }}
+      />
+
+      {/* Capa sutil de tramado Bayer sobre el fondo */}
+      {intensidadDithering > 0 && (
+        <DegradadoTramado
+          colores={["#001f0c", "transparent", "#001f0c"]}
+          direccion="horizontal"
+          ancho={800}
+          alto={600}
+          escalaPixel={escalaPixelDithering}
+          style={{
+            position: "absolute",
+            inset: 0,
+            zIndex: 4,
+            opacity: intensidadDithering,
+            mixBlendMode: "multiply",
+          }}
+        />
+      )}
+    </div>
   );
 };

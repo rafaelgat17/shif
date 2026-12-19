@@ -50,10 +50,10 @@ export const Pantalla43: React.FC<Pantalla43Props> = ({
     >
       <div className="capa-contenido">{children}</div>
 
-      {/* Firma oficial del autor en la esquina inferior derecha */}
+      {/* Marca de copyright en la esquina inferior derecha */}
       {mostrarCopyright && (
         <footer className="marca-copyright-esquina" aria-label="Derechos de autor">
-          Rafael Gato © 2026
+          SHIF © 2026
         </footer>
       )}
 

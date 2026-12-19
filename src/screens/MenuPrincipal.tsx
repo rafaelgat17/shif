@@ -227,22 +227,8 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
         cursorNormalizado={cursorNorm}
       />
 
-      {/* Barra superior estilo retransmisión / PC Fútbol 5.0 */}
+      {/* Barra superior transparente solo con controles rápidos */}
       <header className="barra-superior-2000">
-        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-          <span
-            style={{
-              backgroundColor: "#d8a848",
-              color: "#1a1100",
-              padding: "1px 5px",
-              fontWeight: "bold",
-            }}
-          >
-            EDICIÓN 5.0
-          </span>
-          <span>SUPREMACÍA IMPERIAL HISPALENSE • PROVINCIA DE SEVILLA</span>
-        </div>
-
         <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
           <button
             type="button"
@@ -251,11 +237,11 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
               sonarClick();
               onActualizarOpciones({
                 ...opciones,
-                crtActivo: !opciones.crtActivo,
+                moneda: opciones.moneda === "PTA" ? "EUR" : "PTA",
               });
             }}
           >
-            CRT: {opciones.crtActivo ? "ON" : "OFF"}
+            {opciones.moneda}
           </button>
           <button
             type="button"
@@ -275,11 +261,11 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
               sonarClick();
               onActualizarOpciones({
                 ...opciones,
-                moneda: opciones.moneda === "PTA" ? "EUR" : "PTA",
+                crtActivo: !opciones.crtActivo,
               });
             }}
           >
-            {opciones.moneda}
+            CRT: {opciones.crtActivo ? "ON" : "OFF"}
           </button>
         </div>
       </header>

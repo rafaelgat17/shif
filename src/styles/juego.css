@@ -544,14 +544,12 @@ body,
   z-index: 15;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   padding: 0 8px;
-  background: linear-gradient(180deg, #0d2b1a 0%, #05160c 100%);
-  border-bottom: 2px solid var(--shif-albero);
-  color: #e6f7ec;
-  font-size: 10px;
-  letter-spacing: 0.5px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  background: transparent;
+  border-bottom: none;
+  box-shadow: none;
+  pointer-events: none;
 }
 
 .chip-retro-2000 {
@@ -565,6 +563,7 @@ body,
   font-weight: bold;
   font-size: 10px;
   cursor: pointer;
+  pointer-events: auto;
 }
 
 .chip-retro-2000:hover {
@@ -728,14 +727,12 @@ body,
   z-index: 15;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   padding: 0 8px;
-  background: linear-gradient(180deg, #0d2b1a 0%, #05160c 100%);
-  border-bottom: 2px solid var(--shif-albero);
-  color: #e6f7ec;
-  font-size: 10px;
-  letter-spacing: 0.5px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  background: transparent;
+  border-bottom: none;
+  box-shadow: none;
+  pointer-events: none;
 }
 
 .chip-retro-2000 {
@@ -749,6 +746,7 @@ body,
   font-weight: bold;
   font-size: 10px;
   cursor: pointer;
+  pointer-events: auto;
 }
 
 .chip-retro-2000:hover {

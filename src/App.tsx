@@ -18,6 +18,7 @@ export function App() {
   const [mostrarBBDDDesdeManager, setMostrarBBDDDesdeManager] =
     useState<boolean>(false);
   const [saltarIntro, setSaltarIntro] = useState<boolean>(false);
+  const [menuListo, setMenuListo] = useState<boolean>(false);
 
   useEffect(() => {
     setSonidoHabilitado(opciones.sonidoActivo);
@@ -31,11 +32,14 @@ export function App() {
     guardarOpciones(nuevas);
   }, []);
 
+  const mostrarCopyright =
+    mostrarBBDDDesdeManager || partidaActiva !== null || menuListo;
+
   return (
     <Pantalla43
       crtActivo={opciones.crtActivo}
       nivelTramado={opciones.nivelTramado}
-      mostrarCopyright={true}
+      mostrarCopyright={mostrarCopyright}
     >
       {mostrarBBDDDesdeManager ? (
         <BaseDatosClubes onVolver={() => setMostrarBBDDDesdeManager(false)} />
@@ -55,6 +59,7 @@ export function App() {
           opciones={opciones}
           onActualizarOpciones={actualizarOpciones}
           onIniciarPartida={(partida) => setPartidaActiva(partida)}
+          onCambioEstadoMenuListo={setMenuListo}
           saltarIntroDirecto={saltarIntro}
         />
       )}
