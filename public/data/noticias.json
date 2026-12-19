@@ -1,0 +1,61 @@
+[
+  {
+    "categoria": "COMPETICION",
+    "texto": "Todo preparado para el inicio de una nueva temporada en las divisiones provinciales."
+  },
+  {
+    "categoria": "PRETEMPORADA",
+    "texto": "Los cuerpos tecnicos ultiman la puesta a punto fisica antes de la primera jornada."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "Los terrenos de juego de la comarca presentan un cesped cuidado tras las obras de verano."
+  },
+  {
+    "categoria": "CANTERA",
+    "texto": "Varios juveniles destacan en los entrenamientos de promocion rumbo al primer equipo."
+  },
+  {
+    "categoria": "MERCADO",
+    "texto": "Los clubes mantienen la cautela economica y estudian refuerzos en el mercado de agentes libres."
+  },
+  {
+    "categoria": "AFICION",
+    "texto": "Buen ritmo en la renovacion de abonos de cara al estreno liguero del fin de semana."
+  },
+  {
+    "categoria": "ARBITRAJE",
+    "texto": "El comite tecnico recuerda las directrices de deportividad y respeto para la nueva campana."
+  },
+  {
+    "categoria": "COPA",
+    "texto": "Expectacion ante los posibles cruces de eliminatoria directa entre categorias distintas."
+  },
+  {
+    "categoria": "TACTICA",
+    "texto": "Los entrenadores ensayan variantes entre el 4-4-2 clasico y sistemas con tres centrales."
+  },
+  {
+    "categoria": "ECONOMIA",
+    "texto": "Las directivas ajustan los presupuestos semanales para equilibrar taquilla y salarios."
+  },
+  {
+    "categoria": "CLIMA",
+    "texto": "Se esperan tardes templadas y cielos despejados para los partidos de apertura."
+  },
+  {
+    "categoria": "ENFERMERIA",
+    "texto": "Los servicios medicos recomiendan rotaciones graduales durante las primeras semanas."
+  },
+  {
+    "categoria": "COMARCA",
+    "texto": "Los duelos vecinales vuelven a concentrar la atencion de los seguidores locales."
+  },
+  {
+    "categoria": "ENTRENAMIENTO",
+    "texto": "Las sesiones especificas de porteria y estrategia ganan peso en la preparacion semanal."
+  },
+  {
+    "texto": "Consulta la base de datos del menu para revisar fichas, colores y estadios de cada club."
+  }
+]

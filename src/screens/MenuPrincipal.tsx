@@ -3,6 +3,10 @@ import { BotonAero } from "../components/BotonAero";
 import { FondoMosaicoSevilla } from "../components/FondoMosaicoSevilla";
 import { ImagenRetro } from "../components/ImagenRetro";
 import { VentanaW95 } from "../components/VentanaW95";
+import {
+  formatearCadenaTeletipo,
+  obtenerNoticiasArranque,
+} from "../data/noticias";
 import { sonarClick, sonarConfirmar, sonarError, sonarHover } from "../engine/sonido";
 import type { OpcionesSistema, PartidaGuardada } from "../types/juego";
 import { BaseDatosClubes } from "./BaseDatosClubes";
@@ -84,6 +88,19 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
     x: 0.5,
     y: 0.5,
   });
+  const [textoTeletipo, setTextoTeletipo] = useState<string>("");
+
+  useEffect(() => {
+    let cancelado = false;
+    obtenerNoticiasArranque().then((lista) => {
+      if (!cancelado) {
+        setTextoTeletipo(formatearCadenaTeletipo(lista));
+      }
+    });
+    return () => {
+      cancelado = true;
+    };
+  }, []);
 
   const abrirOpcion = useCallback((id: OpcionMenuPrincipal) => {
     setVistaModal(id);
@@ -331,15 +348,17 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
         </div>
       </div>
 
-      {/* Teletipo de noticias años 2000 */}
+      {/* Teletipo de prensa deportiva alineado con el copyright */}
       <div className="teletipo-barra" aria-hidden="true">
         <div className="teletipo-etiqueta">PRENSA DEPORTIVA</div>
         <div className="teletipo-pista">
-          <div className="teletipo-texto">
-            ★ SEVILLA HISPALIS IMPERIAL FÚTBOL (SHIF) ★ Sistema dinámico de
-            ligas provinciales y Copa Hispalis ★ Consulta la BASE DE DATOS para
-            ver escudos, equipaciones y estadios ★ Usa ↑ ↓ y ENTER para navegar
-            ★
+          <div
+            className="teletipo-texto"
+            style={{
+              animationPlayState: pausarFondo ? "paused" : "running",
+            }}
+          >
+            {textoTeletipo}
           </div>
         </div>
       </div>

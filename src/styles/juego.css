@@ -582,7 +582,7 @@ body,
   align-items: center;
   background: linear-gradient(180deg, #092013 0%, #030e07 100%);
   border-top: 2px solid var(--shif-albero);
-  padding-right: 126px; /* Espacio reservado para Rafael Gato © 2026 */
+  padding-right: 92px; /* Espacio reservado y alineado con SHIF © 2026 */
   overflow: hidden;
 }
 
@@ -765,7 +765,7 @@ body,
   align-items: center;
   background: linear-gradient(180deg, #092013 0%, #030e07 100%);
   border-top: 2px solid var(--shif-albero);
-  padding-right: 126px; /* Espacio reservado para Rafael Gato © 2026 */
+  padding-right: 92px; /* Espacio reservado y alineado con SHIF © 2026 */
   overflow: hidden;
 }
 
