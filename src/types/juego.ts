@@ -4,6 +4,7 @@ export type VelocidadSimulacion = "lenta" | "normal" | "rapida";
 
 export interface OpcionesSistema {
   crtActivo: boolean;
+  paletaWin98Activa: boolean;
   nivelTramado: NivelTramado;
   sonidoActivo: boolean;
   volumenSfx: number; // 0 a 100

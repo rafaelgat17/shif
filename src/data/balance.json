@@ -1,0 +1,37 @@
+{
+  "filtrosVisuales": {
+    "cuantizacion": {
+      "nivelesR": 6,
+      "nivelesG": 6,
+      "nivelesB": 6,
+      "colorInterpolationFilters": "sRGB"
+    },
+    "bayer4x4": {
+      "matriz": [
+        [0, 8, 2, 10],
+        [12, 4, 14, 6],
+        [3, 11, 1, 9],
+        [15, 7, 13, 5]
+      ],
+      "escalaPixel": 1,
+      "modoMezcla": "overlay",
+      "opacidad": {
+        "desactivado": 0,
+        "suave": 0.14,
+        "clasico": 0.28
+      }
+    },
+    "crt": {
+      "scanlineOpacidad": 0.14,
+      "scanlineAltoPx": 1,
+      "scanlinePasoPx": 3,
+      "vinetaOpacidad": 0.36,
+      "vinetaInicioPct": 60,
+      "radioCurvaturaPx": 18,
+      "sombraBiselOpacidad": 0.55,
+      "brilloTuboOpacidad": 0.06,
+      "contraste": 1.04,
+      "brillo": 1.03
+    }
+  }
+}

@@ -56,6 +56,7 @@ export function App() {
   return (
     <Pantalla43
       crtActivo={opciones.crtActivo}
+      paletaWin98Activa={opciones.paletaWin98Activa}
       nivelTramado={opciones.nivelTramado}
       mostrarCopyright={mostrarCopyright}
     >

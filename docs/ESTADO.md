@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 4 (sistema de diseño y componentes en React).
+**Última actualización:** Fase 5 (filtros visuales globales: paleta Windows 98, tramado Bayer 4x4 y Monitor CRT).
 
 ## Fases completadas (0 a 3.5)
 
@@ -15,6 +15,10 @@
 - Se crearon los 11 componentes reutilizables y los 5 específicos (`BarraAtributo`, `MiniColores`, `InsigniaHistorico`, `Estrellas` con medias estrellas en SVG y `Dinero`) en `src/components/ui/`.
 - Se añadió la galería de desarrollo `src/screens/GaleriaComponentes.tsx` accesible en `#/galeria` (solo en `DEV`), mostrando los estados normal, hover, activo y desactivado con datos ficticios y sin emojis.
 - Verificación: `oxlint` 0 errores y `vite build` correcto; persiste únicamente el error de tipos preexistente en `src/engine/guardado.ts` ya listado abajo.
+- **Fase 5:** Se creó `src/data/balance.json` con las constantes de `filtrosVisuales` (cuantización RGB 6x6x6 estilo Windows 98 de 256 colores, matriz y opacidades Bayer 4x4, y parámetros de Monitor CRT en CSS).
+- Se implementó `src/components/FiltroGlobalRetro.tsx` con el filtro SVG `feComponentTransfer` (`sRGB`, `discrete`) y el patrón Bayer 4x4 generado desde el archivo de balance.
+- Se reestructuró `src/components/Pantalla43.tsx` para mezclar el tramado Bayer 4x4 (`overlay`) dentro de `.capa-filtro-win98` antes de la cuantización SVG (cubriendo DOM, imágenes, vídeo y futuro `<canvas>` WebGL) y mantener la capa CRT simulada en CSS por fuera.
+- Se añadió la opción independiente `paletaWin98Activa` en `OpcionesSistema`, `OPCIONES_POR_DEFECTO` y `src/screens/Opciones.tsx` para alternar los tres ajustes en caliente sin recargar.
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -29,7 +33,7 @@
 |---|---|---|---|
 | 1 | 3.5 | Sincronizar la documentación (sin tocar código) | Completada |
 | 2 | 4 | Sistema de diseño y componentes (React) | Completada |
-| 3 | 5 | Filtros globales: paleta, tramado y CRT | Pendiente |
+| 3 | 5 | Filtros globales: paleta, tramado y CRT | Completada |
 | 4 | 6 | Opciones funcionales y audio breakbeat | Pendiente |
 | 5 | 7 | Pantalla de carga con mapa dorado | Pendiente |
 | 6 | 8A | Datos de clubes y divisiones | Pendiente |

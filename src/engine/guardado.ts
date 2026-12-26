@@ -28,6 +28,7 @@ export const RANURAS_GUARDADO: RanuraGuardado[] = [
 
 export const OPCIONES_POR_DEFECTO: OpcionesSistema = {
   crtActivo: true,
+  paletaWin98Activa: true,
   nivelTramado: "suave",
   sonidoActivo: true,
   volumenSfx: 85,

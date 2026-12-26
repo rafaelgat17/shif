@@ -68,8 +68,26 @@ body,
   z-index: 10;
 }
 
+/* Capa raíz del filtro SVG global (sin transform para evitar artefactos) */
+.capa-filtro-win98 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Curvatura simulada ligera en CSS cuando el Monitor CRT está activo */
+.pantalla-crt-curva {
+  transition: border-radius 0.16s ease;
+  box-shadow:
+    0 0 0 3px #101814,
+    0 0 0 5px #050806,
+    0 14px 52px rgba(0, 0, 0, 0.95);
+}
+
 /* =========================================================
-   SISTEMA DE TRAMADO DE PÍXELES Y CRT AÑOS 2000
+   SISTEMA DE TRAMADO BAYER 4x4 Y MONITOR CRT
    ========================================================= */
 
 .filtro-dithering-global {
@@ -77,35 +95,17 @@ body,
   inset: 0;
   z-index: 90;
   pointer-events: none;
-  background-image:
-    linear-gradient(45deg, #000000 25%, transparent 25%),
-    linear-gradient(-45deg, #000000 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #000000 75%),
-    linear-gradient(-45deg, transparent 75%, #000000 75%);
-  background-size: 2px 2px;
-  background-position: 0 0, 0 1px, 1px -1px, -1px 0;
-  mix-blend-mode: multiply;
+  background-repeat: repeat;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
 }
 
-/* Scanlines finas + curvatura/viñeta sutil de monitor CRT 2000 */
+/* Scanlines finas + viñeta y bisel curvo simulado en CSS */
 .capa-crt-2000 {
   position: absolute;
   inset: 0;
   z-index: 92;
   pointer-events: none;
-  background:
-    repeating-linear-gradient(
-      0deg,
-      rgba(0, 0, 0, 0.14) 0px,
-      rgba(0, 0, 0, 0.14) 1px,
-      transparent 1px,
-      transparent 3px
-    ),
-    radial-gradient(
-      ellipse at center,
-      rgba(255, 255, 255, 0) 64%,
-      rgba(0, 12, 6, 0.34) 100%
-    );
 }
 
 /* Firma de copyright en la esquina inferior derecha */

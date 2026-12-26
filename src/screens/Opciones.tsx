@@ -74,7 +74,30 @@ export const Opciones: React.FC<OpcionesProps> = ({
               alignItems: "center",
             }}
           >
-            <strong>Filtro Tramado Bayer 4×4:</strong>
+            <strong>Paleta Windows 98 (256 colores):</strong>
+            <button
+              type="button"
+              className={`w95-boton ${opciones.paletaWin98Activa ? "w95-boton-verde" : ""}`}
+              onClick={() => {
+                sonarClick();
+                onActualizarOpciones({
+                  ...opciones,
+                  paletaWin98Activa: !opciones.paletaWin98Activa,
+                });
+              }}
+            >
+              {opciones.paletaWin98Activa ? "ACTIVADO" : "DESACTIVADO"}
+            </button>
+          </div>
+
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+            }}
+          >
+            <strong>Filtro Tramado Bayer 4x4:</strong>
             <div style={{ display: "flex", gap: "4px" }}>
               {(["suave", "clasico", "desactivado"] as NivelTramado[]).map(
                 (niv) => (
