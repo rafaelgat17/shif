@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 3.5 (sincronización de documentación).
+**Última actualización:** Fase 4 (sistema de diseño y componentes en React).
 
 ## Fases completadas (0 a 3.5)
 
@@ -11,6 +11,10 @@
 - **Fase 2:** Fondo dinámico diagonal con perspectiva (`FondoAeroAnimado` / estilos de interfaz).
 - **Fase 3:** Barra de noticias de prensa con archivo editable (`public/data/noticias.json` y `src/data/noticias.ts`).
 - **Fase 3.5:** Sincronización de documentación. Se añadió el aviso de precedencia al inicio de `docs/ESPECIFICACIONES.md`, se creó este `docs/ESTADO.md` y se verificaron los choques entre el código base existente y `docs/ADENDA_v2.md` (sin modificar código).
+- **Fase 4:** Sistema de diseño web 2.0 en `src/styles/sistema-diseno.css` (variables únicas de color, radios, sombras, tipografía y paleta arcoíris de atributos).
+- Se crearon los 11 componentes reutilizables y los 5 específicos (`BarraAtributo`, `MiniColores`, `InsigniaHistorico`, `Estrellas` con medias estrellas en SVG y `Dinero`) en `src/components/ui/`.
+- Se añadió la galería de desarrollo `src/screens/GaleriaComponentes.tsx` accesible en `#/galeria` (solo en `DEV`), mostrando los estados normal, hover, activo y desactivado con datos ficticios y sin emojis.
+- Verificación: `oxlint` 0 errores y `vite build` correcto; persiste únicamente el error de tipos preexistente en `src/engine/guardado.ts` ya listado abajo.
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -24,7 +28,7 @@
 | Orden | Fase | Contenido | Estado |
 |---|---|---|---|
 | 1 | 3.5 | Sincronizar la documentación (sin tocar código) | Completada |
-| 2 | 4 | Sistema de diseño y componentes (React) | Pendiente |
+| 2 | 4 | Sistema de diseño y componentes (React) | Completada |
 | 3 | 5 | Filtros globales: paleta, tramado y CRT | Pendiente |
 | 4 | 6 | Opciones funcionales y audio breakbeat | Pendiente |
 | 5 | 7 | Pantalla de carga con mapa dorado | Pendiente |

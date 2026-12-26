@@ -864,8 +864,8 @@
     "curiosidades": []
   },
     {
-    "id": "cd-el-palmar-vereda-real",
-    "club_key": "CD El Palmar Vereda Real",
+    "id": "ud-moron-cf",
+    "club_key": "UD Morón CF",
     "nombre_oficial_completo": "Unión Deportiva Morón Club de Fútbol",
     "municipio": "El Palmar de Troya",
     "barrio_distrito_pedania": null,
@@ -1049,7 +1049,7 @@
     "equipador": "Mercury",
     "estado": "Activo",
     "estrellas": 1.5,
-    "escudo": "",
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/ad_cerro_del_aguila.png",
     "curiosidades": []
   },
     {
@@ -1319,7 +1319,7 @@
     "equipador": "Strio",
     "estado": "Activo",
     "estrellas": 1.5,
-    "escudo": "",
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/atletico_olivarense.png",
     "curiosidades": []
   },
     {
@@ -1913,7 +1913,7 @@
     "equipador": "Puma",
     "estado": "Activo",
     "estrellas": 1,
-    "escudo": "",
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_burguillos.png",
     "curiosidades": []
   },
     {
@@ -1940,7 +1940,7 @@
     "equipador": "Macron",
     "estado": "Activo",
     "estrellas": 1,
-    "escudo": "",
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_priorato_juventud.png",
     "curiosidades": []
   },
     {

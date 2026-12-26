@@ -4,11 +4,16 @@ import { cargarOpciones, guardarOpciones } from "./engine/guardado";
 import { setSonidoHabilitado, setVolumenSfx } from "./engine/sonido";
 import { BaseDatosClubes } from "./screens/BaseDatosClubes";
 import { CargaIntro } from "./screens/CargaIntro";
+import { GaleriaComponentes } from "./screens/GaleriaComponentes";
 import { PanelManager } from "./screens/PanelManager";
 import "./styles/juego.css";
 import type { OpcionesSistema, PartidaGuardada } from "./types/juego";
 
 export function App() {
+  const [mostrarGaleriaDev, setMostrarGaleriaDev] = useState<boolean>(
+    () =>
+      import.meta.env.DEV && window.location.hash === "#/galeria"
+  );
   const [opciones, setOpciones] = useState<OpcionesSistema>(() =>
     cargarOpciones()
   );
@@ -21,6 +26,15 @@ export function App() {
   const [menuListo, setMenuListo] = useState<boolean>(false);
 
   useEffect(() => {
+    if (!import.meta.env.DEV) return;
+    const onHashChange = () => {
+      setMostrarGaleriaDev(window.location.hash === "#/galeria");
+    };
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  useEffect(() => {
     setSonidoHabilitado(opciones.sonidoActivo);
     setVolumenSfx(opciones.volumenSfx);
   }, [opciones.sonidoActivo, opciones.volumenSfx]);
@@ -31,6 +45,10 @@ export function App() {
     setVolumenSfx(nuevas.volumenSfx);
     guardarOpciones(nuevas);
   }, []);
+
+  if (mostrarGaleriaDev) {
+    return <GaleriaComponentes />;
+  }
 
   const mostrarCopyright =
     mostrarBBDDDesdeManager || partidaActiva !== null || menuListo;
