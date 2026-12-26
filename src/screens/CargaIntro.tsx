@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { DeconstruccionBlanco } from "../components/DeconstruccionBlanco";
 import { DegradadoTramado } from "../components/DegradadoTramado";
+import { MapaProvinciaFondo } from "../components/MapaProvinciaFondo";
 import { sonarArranque, sonarClick } from "../engine/sonido";
 import type { OpcionesSistema, PartidaGuardada } from "../types/juego";
 import { MenuPrincipal } from "./MenuPrincipal";
@@ -213,9 +214,14 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
             justifyContent: "center",
             gap: "12px",
             backgroundColor: "#008080",
+            overflow: "hidden",
           }}
         >
-          <div className="w95-ventana" style={{ width: "440px" }}>
+          <MapaProvinciaFondo />
+          <div
+            className="w95-ventana"
+            style={{ width: "440px", position: "relative", zIndex: 2 }}
+          >
             <div
               className="w95-barra-titulo"
               style={{ position: "relative", overflow: "hidden" }}

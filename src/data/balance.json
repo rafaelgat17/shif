@@ -68,5 +68,20 @@
         "intensidadAcordes": 0.82
       }
     }
+  },
+  "mapaCarga": {
+    "numCapas": 14,
+    "profundidadPx": 20,
+    "duracionGiroSeg": 48,
+    "inclinacionXDeg": 18,
+    "perspectivaPx": 950,
+    "opacidad": 0.24,
+    "desenfoquePx": 0.6,
+    "anchoPx": 680,
+    "altoPx": 362,
+    "colorOroClaro": "#f0d384",
+    "colorOroBase": "#d8a848",
+    "colorOroSombra": "#8e691e",
+    "colorOroCanto": "#6d4f14"
   }
 }

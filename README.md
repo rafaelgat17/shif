@@ -148,6 +148,7 @@ Si conoces datos sobre clubes sevillanos (fundación, estadios, colores, curiosi
 
 - Inspirado en **PC Fútbol 5.0**, de Dinamic Multimedia. Este proyecto es un homenaje sin ánimo de lucro y no está afiliado a sus creadores.
 - Escudos, nombres y datos de clubes: autoría y recopilación propias.
+- Mapa municipal de la provincia de Sevilla (`src/assets/mapas/Sevilla_-_Mapa_municipal.svg.webp`): derivado de *Sevilla - Mapa municipal.svg* en Wikimedia Commons, obra de **Emilio Gómez Fernández**, bajo licencias **CC BY-SA 3.0 Unported** y **GFDL 1.2 o posterior**.
 
 ## Licencia
 

@@ -314,6 +314,55 @@ body,
   background-color: #000000;
 }
 
+.mapa-provincia-escena {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.mapa-provincia-volumen {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  animation-name: mapa-provincia-girar;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.mapa-provincia-capa {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  backface-visibility: visible;
+  pointer-events: none;
+}
+
+@keyframes mapa-provincia-girar {
+  from {
+    transform: rotateX(var(--mapa-inclinacion-x, 18deg)) rotateY(0deg);
+  }
+  to {
+    transform: rotateX(var(--mapa-inclinacion-x, 18deg)) rotateY(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mapa-provincia-volumen {
+    animation: none;
+    transform: rotateX(var(--mapa-inclinacion-x, 18deg)) rotateY(-18deg);
+  }
+}
+
 .video-intro-shif {
   position: absolute;
   inset: 0;

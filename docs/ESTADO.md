@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 6 (opciones persistentes, formateo de divisa desde balance y audio breakbeat Web Audio API).
+**Última actualización:** Fase 7 (mapa dorado 3D de la provincia de Sevilla en la pantalla de carga).
 
 ## Fases completadas (0 a 3.5)
 
@@ -23,6 +23,10 @@
 - Se reescribió `src/engine/sonido.ts` con Web Audio API (sin archivos): secuenciador breakbeat de 16 pasos con bombo sincopado, caja en 2 y 4 con notas fantasma, hi-hats con swing, bajo (cuadrada + sierra) y acordes chiptune en cadencia andaluza (Am, G, F, E).
 - Se completaron los SFX sintetizados (clic, hover, silbato, público con ruido filtrado, gol con afición, error y caja registradora) y el desbloqueo tras la primera interacción conectado en `src/App.tsx` y `src/screens/PanelManager.tsx`.
 - Se sincronizaron los controles de `src/screens/Opciones.tsx` (añadiendo botones de prueba SFX/tema) con la barra superior (`AUDIO: ON/OFF`, moneda y CRT) y se enlazó `formatearDinero` en `src/engine/economia.ts` a `balance.json`.
+- **Fase 7:** Se añadieron los parámetros `mapaCarga` en `src/data/balance.json` (capas, profundidad, velocidad de giro, inclinación, perspectiva, opacidad, desenfoque y tonos dorados).
+- Se creó `src/components/MapaProvinciaFondo.tsx` usando `src/assets/mapas/Sevilla_-_Mapa_municipal.svg.webp` como máscara CSS en 14 capas extruidas en 3D con animación GPU (`transform: rotateX/rotateY`), respetando `prefers-reduced-motion`.
+- Se integró detrás de la ventana de carga en `src/screens/CargaIntro.tsx` (`z-index: 0` frente a `z-index: 2`), con opacidad baja y desenfoque sutil para no tapar el contenido ni restar fluidez.
+- Se añadió la atribución del mapa en `README.md` (Emilio Gómez Fernández, Wikimedia Commons, CC BY-SA 3.0 / GFDL).
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -39,7 +43,7 @@
 | 2 | 4 | Sistema de diseño y componentes (React) | Completada |
 | 3 | 5 | Filtros globales: paleta, tramado y CRT | Completada |
 | 4 | 6 | Opciones funcionales y audio breakbeat | Completada |
-| 5 | 7 | Pantalla de carga con mapa dorado | Pendiente |
+| 5 | 7 | Pantalla de carga con mapa dorado | Completada |
 | 6 | 8A | Datos de clubes y divisiones | Pendiente |
 | 7 | 8B | Generador de jugadores | Pendiente |
 | 8 | 9 | Base de datos: divisiones y fichas | Pendiente |
