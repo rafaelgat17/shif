@@ -1,3 +1,4 @@
+import balanceData from "../data/balance.json";
 import type {
   InfraestructuraClub,
   JugadorPlantilla,
@@ -5,8 +6,8 @@ import type {
   PartidaGuardada,
 } from "../types/juego";
 
-// Conversión oficial año 2000: 1 EUR = 166.386 PTA
-const FACTOR_PTA = 166.386;
+// Conversión oficial: 1 EUR = 166,386 PTA (desde src/data/balance.json)
+const FACTOR_PTA = balanceData.economia.factorEurPta;
 
 export function formatearDinero(euros: number, moneda: MonedaJuego): string {
   const signo = euros < 0 ? "-" : "";

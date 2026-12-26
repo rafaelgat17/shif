@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 5 (filtros visuales globales: paleta Windows 98, tramado Bayer 4x4 y Monitor CRT).
+**Última actualización:** Fase 6 (opciones persistentes, formateo de divisa desde balance y audio breakbeat Web Audio API).
 
 ## Fases completadas (0 a 3.5)
 
@@ -19,6 +19,10 @@
 - Se implementó `src/components/FiltroGlobalRetro.tsx` con el filtro SVG `feComponentTransfer` (`sRGB`, `discrete`) y el patrón Bayer 4x4 generado desde el archivo de balance.
 - Se reestructuró `src/components/Pantalla43.tsx` para mezclar el tramado Bayer 4x4 (`overlay`) dentro de `.capa-filtro-win98` antes de la cuantización SVG (cubriendo DOM, imágenes, vídeo y futuro `<canvas>` WebGL) y mantener la capa CRT simulada en CSS por fuera.
 - Se añadió la opción independiente `paletaWin98Activa` en `OpcionesSistema`, `OPCIONES_POR_DEFECTO` y `src/screens/Opciones.tsx` para alternar los tres ajustes en caliente sin recargar.
+- **Fase 6:** Se amplió `src/data/balance.json` con `economia.factorEurPta` (166,386) y las constantes `audio` (ganancias, planificación y parámetros de los 3 temas: `menu` 132 BPM, `gestion` 136 BPM y `partido` 140 BPM).
+- Se reescribió `src/engine/sonido.ts` con Web Audio API (sin archivos): secuenciador breakbeat de 16 pasos con bombo sincopado, caja en 2 y 4 con notas fantasma, hi-hats con swing, bajo (cuadrada + sierra) y acordes chiptune en cadencia andaluza (Am, G, F, E).
+- Se completaron los SFX sintetizados (clic, hover, silbato, público con ruido filtrado, gol con afición, error y caja registradora) y el desbloqueo tras la primera interacción conectado en `src/App.tsx` y `src/screens/PanelManager.tsx`.
+- Se sincronizaron los controles de `src/screens/Opciones.tsx` (añadiendo botones de prueba SFX/tema) con la barra superior (`AUDIO: ON/OFF`, moneda y CRT) y se enlazó `formatearDinero` en `src/engine/economia.ts` a `balance.json`.
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -34,7 +38,7 @@
 | 1 | 3.5 | Sincronizar la documentación (sin tocar código) | Completada |
 | 2 | 4 | Sistema de diseño y componentes (React) | Completada |
 | 3 | 5 | Filtros globales: paleta, tramado y CRT | Completada |
-| 4 | 6 | Opciones funcionales y audio breakbeat | Pendiente |
+| 4 | 6 | Opciones funcionales y audio breakbeat | Completada |
 | 5 | 7 | Pantalla de carga con mapa dorado | Pendiente |
 | 6 | 8A | Datos de clubes y divisiones | Pendiente |
 | 7 | 8B | Generador de jugadores | Pendiente |

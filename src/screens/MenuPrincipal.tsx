@@ -269,7 +269,7 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
               if (siguiente) sonarConfirmar();
             }}
           >
-            SFX: {opciones.sonidoActivo ? "ON" : "OFF"}
+            AUDIO: {opciones.sonidoActivo ? "ON" : "OFF"}
           </button>
           <button
             type="button"

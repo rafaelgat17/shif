@@ -26,6 +26,7 @@ import {
   type EstadoPartidoVivo,
 } from "../engine/motorPartidos";
 import {
+  setTemaMusica,
   sonarClick,
   sonarConfirmar,
   sonarError,
@@ -157,6 +158,13 @@ export const PanelManager: React.FC<PanelManagerProps> = ({
   const [simulandoEnVivo, setSimulandoEnVivo] = useState<boolean>(false);
   const [pausaTactica, setPausaTactica] = useState<boolean>(false);
   const timerVivoRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    setTemaMusica(simulandoEnVivo ? "partido" : "gestion");
+    return () => {
+      setTemaMusica("gestion");
+    };
+  }, [simulandoEnVivo]);
 
   const clubJugador = partida.clubes[partida.clubJugadorSlug];
 

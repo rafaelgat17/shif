@@ -33,5 +33,40 @@
       "contraste": 1.04,
       "brillo": 1.03
     }
+  },
+  "economia": {
+    "factorEurPta": 166.386
+  },
+  "audio": {
+    "gananciaBaseSfx": 0.85,
+    "gananciaBaseMusica": 0.28,
+    "planificacionMs": 25,
+    "anticipacionSeg": 0.1,
+    "temas": {
+      "menu": {
+        "bpm": 132,
+        "swing": 0.16,
+        "octavaBajo": 2,
+        "brilloFiltro": 1150,
+        "intensidadBateria": 0.85,
+        "intensidadAcordes": 0.72
+      },
+      "gestion": {
+        "bpm": 136,
+        "swing": 0.14,
+        "octavaBajo": 2,
+        "brilloFiltro": 1350,
+        "intensidadBateria": 0.9,
+        "intensidadAcordes": 0.65
+      },
+      "partido": {
+        "bpm": 140,
+        "swing": 0.1,
+        "octavaBajo": 2,
+        "brilloFiltro": 1850,
+        "intensidadBateria": 1.05,
+        "intensidadAcordes": 0.82
+      }
+    }
   }
 }

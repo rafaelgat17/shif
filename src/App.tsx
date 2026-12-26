@@ -1,7 +1,13 @@
 import { useCallback, useEffect, useState } from "react";
 import { Pantalla43 } from "./components/Pantalla43";
 import { cargarOpciones, guardarOpciones } from "./engine/guardado";
-import { setSonidoHabilitado, setVolumenSfx } from "./engine/sonido";
+import {
+  inicializarDesbloqueoAudio,
+  setSonidoHabilitado,
+  setTemaMusica,
+  setVolumenMusica,
+  setVolumenSfx,
+} from "./engine/sonido";
 import { BaseDatosClubes } from "./screens/BaseDatosClubes";
 import { CargaIntro } from "./screens/CargaIntro";
 import { GaleriaComponentes } from "./screens/GaleriaComponentes";
@@ -35,14 +41,29 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    const limpiarDesbloqueo = inicializarDesbloqueoAudio();
+    return limpiarDesbloqueo;
+  }, []);
+
+  useEffect(() => {
     setSonidoHabilitado(opciones.sonidoActivo);
     setVolumenSfx(opciones.volumenSfx);
-  }, [opciones.sonidoActivo, opciones.volumenSfx]);
+    setVolumenMusica(opciones.volumenMusica);
+  }, [opciones.sonidoActivo, opciones.volumenSfx, opciones.volumenMusica]);
+
+  useEffect(() => {
+    if (!partidaActiva || mostrarBBDDDesdeManager) {
+      setTemaMusica("menu");
+    } else {
+      setTemaMusica("gestion");
+    }
+  }, [partidaActiva, mostrarBBDDDesdeManager]);
 
   const actualizarOpciones = useCallback((nuevas: OpcionesSistema) => {
     setOpciones(nuevas);
     setSonidoHabilitado(nuevas.sonidoActivo);
     setVolumenSfx(nuevas.volumenSfx);
+    setVolumenMusica(nuevas.volumenMusica);
     guardarOpciones(nuevas);
   }, []);
 

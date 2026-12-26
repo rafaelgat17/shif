@@ -1,6 +1,17 @@
 import React from "react";
 import { VentanaW95 } from "../components/VentanaW95";
-import { sonarClick, sonarConfirmar } from "../engine/sonido";
+import {
+  getTemaMusica,
+  setTemaMusica,
+  sonarCajaRegistradora,
+  sonarClick,
+  sonarConfirmar,
+  sonarError,
+  sonarGol,
+  sonarPublico,
+  sonarSilbato,
+  type TemaMusica,
+} from "../engine/sonido";
 import type {
   NivelTramado,
   OpcionesSistema,
@@ -18,6 +29,10 @@ export const Opciones: React.FC<OpcionesProps> = ({
   onActualizarOpciones,
   onCerrar,
 }) => {
+  const [temaPrueba, setTemaPrueba] = React.useState<TemaMusica>(() =>
+    getTemaMusica()
+  );
+
   return (
     <div
       style={{
@@ -161,6 +176,7 @@ export const Opciones: React.FC<OpcionesProps> = ({
                   volumenSfx: Number(e.target.value),
                 })
               }
+              onPointerUp={() => sonarClick()}
               style={{ width: "160px" }}
             />
           </div>
@@ -240,6 +256,64 @@ export const Opciones: React.FC<OpcionesProps> = ({
             >
               {opciones.moneda === "PTA" ? "PESETAS (PTA)" : "EUROS (€)"}
             </button>
+          </div>
+
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              gap: "6px",
+              paddingTop: "4px",
+              borderTop: "1px solid rgba(0,0,0,0.16)",
+            }}
+          >
+            <strong>Prueba SFX:</strong>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "3px", justifyContent: "flex-end" }}>
+              <button type="button" className="w95-boton" style={{ padding: "2px 5px", fontSize: "9px" }} onClick={sonarSilbato}>
+                SILBATO
+              </button>
+              <button type="button" className="w95-boton" style={{ padding: "2px 5px", fontSize: "9px" }} onClick={() => sonarPublico()}>
+                PUBLICO
+              </button>
+              <button type="button" className="w95-boton" style={{ padding: "2px 5px", fontSize: "9px" }} onClick={sonarGol}>
+                GOL
+              </button>
+              <button type="button" className="w95-boton" style={{ padding: "2px 5px", fontSize: "9px" }} onClick={sonarError}>
+                ERROR
+              </button>
+              <button type="button" className="w95-boton" style={{ padding: "2px 5px", fontSize: "9px" }} onClick={sonarCajaRegistradora}>
+                CAJA
+              </button>
+            </div>
+          </div>
+
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              gap: "6px",
+            }}
+          >
+            <strong>Tema música:</strong>
+            <div style={{ display: "flex", gap: "3px" }}>
+              {(["menu", "gestion", "partido"] as TemaMusica[]).map((tema) => (
+                <button
+                  key={tema}
+                  type="button"
+                  className={`w95-boton ${temaPrueba === tema ? "w95-boton-verde" : ""}`}
+                  style={{ padding: "2px 6px", fontSize: "9px" }}
+                  onClick={() => {
+                    sonarClick();
+                    setTemaPrueba(tema);
+                    setTemaMusica(tema);
+                  }}
+                >
+                  {tema.toUpperCase()}
+                </button>
+              ))}
+            </div>
           </div>
 
           <div
