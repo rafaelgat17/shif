@@ -1,19 +1,235 @@
 [
   {
+    "id": "sevilla-fc",
+    "club_key": "Sevilla FC",
+    "nombre_oficial_completo": "Sevilla Fútbol Club, S.A.D.",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Nervión",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Pancracio Zampabollos Albornoz",
+    "estadio": {
+      "id": "estadio-ramon-sanchez-pizjuan",
+      "nombre": "Estadio Ramón Sánchez-Pizjuán",
+      "foto": "",
+      "aforo": 43883,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#FB0B21",
+      "pantalon": "#FFFFFF",
+      "medias": "#111111"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "real-betis-balompie",
+    "club_key": "Real Betis Balompié",
+    "nombre_oficial_completo": "Real Betis Balompié, S.A.D.",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Heliópolis",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Sisebuto Chufleta Quijano",
+    "estadio": {
+      "id": "estadio-benito-villamarin",
+      "nombre": "Estadio Benito Villamarín",
+      "foto": "",
+      "aforo": 60720,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#008000",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#008000",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 4.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "club-atletico-central",
+    "club_key": "Club Atlético Central",
+    "nombre_oficial_completo": "Club Atlético Central",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Triana",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Hermenegildo Matamoros Cabezón",
+    "estadio": {
+      "id": "estadio-centro-deportivo-vega-de-triana",
+      "nombre": "Centro Deportivo Vega de Triana",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#111111",
+      "pantalon": "#111111",
+      "medias": "#111111"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 3.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "club-atletico-antoniano",
+    "club_key": "Club Atlético Antoniano",
+    "nombre_oficial_completo": "Club Atlético Antoniano",
+    "municipio": "Lebrija",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Eustaquia Farfulla Villalobos",
+    "estadio": {
+      "id": "estadio-municipal-de-lebrija",
+      "nombre": "Estadio Municipal de Lebrija",
+      "foto": "",
+      "aforo": 3500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#D32617",
+      "pantalon": "#FFFFFF",
+      "medias": "#D32617"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 3.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "dos-hermanas-cf-1971",
+    "club_key": "Dos Hermanas CF 1971",
+    "nombre_oficial_completo": "Dos Hermanas Club de Fútbol 1971",
+    "municipio": "Dos Hermanas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Wenceslao Patapalo Argüelles",
+    "estadio": {
+      "id": "estadio-miguel-roman",
+      "nombre": "Estadio Miguel Román",
+      "foto": "",
+      "aforo": 3200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F90101",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#203C9F",
+      "medias": "#F90101"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 3.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ud-tomares",
+    "club_key": "UD Tomares",
+    "nombre_oficial_completo": "Unión Deportiva Tomares",
+    "municipio": "Tomares",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Teodora Gazpacho Barrenechea",
+    "estadio": {
+      "id": "estadio-campo-de-futbol-municipal-san-sebastian",
+      "nombre": "Campo de Fútbol Municipal San Sebastián",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#EFCC31",
+      "camiseta_secundario": "#254075",
+      "pantalon": "#254075",
+      "medias": "#254075"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 3,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-utrera",
+    "club_key": "CD Utrera",
+    "nombre_oficial_completo": "Club Deportivo Utrera",
+    "municipio": "Utrera",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Policarpo Tragaldabas Salvatierra",
+    "estadio": {
+      "id": "estadio-campo-de-futbol-municipal-san-sebastian",
+      "nombre": "Campo de Fútbol Municipal San Sebastián",
+      "foto": "",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#9A2421",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 3,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ub-lebrijana",
+    "club_key": "UB Lebrijana",
+    "nombre_oficial_completo": "Unión Balompédica Lebrijana",
+    "municipio": "Lebrija",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Epifania Pamplina Moraleda",
+    "estadio": {
+      "id": "estadio-elio-antonio-de-nebrija",
+      "nombre": "Estadio Elio Antonio de Nebrija",
+      "foto": "",
+      "aforo": 3500,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#6FBEF1",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#111111",
+      "medias": "#6FBEF1"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-cabecense",
     "club_key": "CD Cabecense",
     "nombre_oficial_completo": "Club Deportivo Cabecense",
     "municipio": "Las Cabezas De San Juan",
     "barrio_distrito_pedania": null,
     "comarca": "Bajo Guadalquivir",
-    "ano_fundacion": 1942,
-    "presidente": "Álvaro Raya Gómez",
+    "presidente": "Recaredo Cascarrabias Montemayor",
     "estadio": {
+      "id": "estadio-municipal-carlos-marchena",
       "nombre": "Estadio Municipal Carlos Marchena",
-      "direccion": "• Calle Pepillo Salvador, s/n, C.P. 41730, Las Cabezas de San Juan, Sevilla",
+      "foto": "",
       "aforo": 3000,
       "inventado": false
     },
-    "colores_equipacion": "Negro y Rojo",
     "colores_hex": {
       "camiseta_principal": "#BE0C1B",
       "camiseta_secundario": "#111111",
@@ -22,6 +238,1817 @@
     },
     "equipador": "Kappa",
     "estado": "Activo",
-    "estrellas": 2.5
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "coria-cf",
+    "club_key": "Coria CF",
+    "nombre_oficial_completo": "Coria Club de Fútbol",
+    "municipio": "Coria del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Escolástica Chicharrón Valdivieso",
+    "estadio": {
+      "id": "estadio-guadalquivir",
+      "nombre": "Estadio Guadalquivir",
+      "foto": "",
+      "aforo": 5000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFCC00",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFCC00"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 3,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "castilleja-cf",
+    "club_key": "Castilleja CF",
+    "nombre_oficial_completo": "Castilleja Club de Fútbol",
+    "municipio": "Castilleja de la Cuesta",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Zoilo Zascandil Peñalver",
+    "estadio": {
+      "id": "estadio-municipal-antonio-almendro",
+      "nombre": "Estadio Municipal Antonio Almendro",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#012A86",
+      "pantalon": "#012A86",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Musai",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "up-viso",
+    "club_key": "UP Viso",
+    "nombre_oficial_completo": "Unión Polideportiva Viso",
+    "municipio": "El Viso del Alcor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Los Alcores",
+    "presidente": "Prudencia Berenjena Santamaría",
+    "estadio": {
+      "id": "estadio-campo-de-futbol-jose-angel-carmona",
+      "nombre": "Campo de Fútbol José Ángel Carmona",
+      "foto": "",
+      "aforo": 800,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#039AC9",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#039AC9",
+      "medias": "#039AC9"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ud-rinconada",
+    "club_key": "UD Rinconada",
+    "nombre_oficial_completo": "Unión Deportiva Rinconada",
+    "municipio": "La Rinconada",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Atanasio Espantapájaros Carvajal",
+    "estadio": {
+      "id": "estadio-nuevo-leonardo-ramos-yerga",
+      "nombre": "Estadio Nuevo Leonardo Ramos Yerga",
+      "foto": "",
+      "aforo": 450,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#2C5EA5",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#2C5EA5",
+      "medias": "#2C5EA5"
+    },
+    "equipador": "Kappa",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "la-barrera-cf",
+    "club_key": "La Barrera CF",
+    "nombre_oficial_completo": "La Barrera Club de Fútbol",
+    "municipio": "Mairena del Alcor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Los Alcores",
+    "presidente": "Casilda Morcilla Benítez",
+    "estadio": {
+      "id": "estadio-campo-de-futbol-jozabed-sanchez-ruiz",
+      "nombre": "Campo de Fútbol Jozabed Sánchez Ruiz",
+      "foto": "",
+      "aforo": 2500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#008000",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#008000",
+      "medias": "#008000"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ud-pilas",
+    "club_key": "UD Pilas",
+    "nombre_oficial_completo": "Unión Deportiva Pilas",
+    "municipio": "Pilas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Bonifacio Trapisonda Orozco",
+    "estadio": {
+      "id": "estadio-municipal-manuel-leonardo-ventura",
+      "nombre": "Estadio Municipal Manuel Leonardo Ventura",
+      "foto": "",
+      "aforo": 4000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#002182",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#002182",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Kelme",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ad-san-jose",
+    "club_key": "AD San José",
+    "nombre_oficial_completo": "Agrupación Deportiva San José",
+    "municipio": "La Rinconada",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Perpetua Zarandaja Alarcón",
+    "estadio": {
+      "id": "estadio-municipal-felipe-del-valle",
+      "nombre": "Estadio Municipal Felipe del Valle",
+      "foto": "",
+      "aforo": 750,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#1E01F2",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#1E01F2"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-mairena",
+    "club_key": "CD Mairena",
+    "nombre_oficial_completo": "Club Deportivo Mairena",
+    "municipio": "Mairena del Alcor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Los Alcores",
+    "presidente": "Gumersindo Cagalera Mendoza",
+    "estadio": {
+      "id": "estadio-san-bartolome",
+      "nombre": "Estadio San Bartolomé",
+      "foto": "",
+      "aforo": 4000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#010101",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#010101",
+      "medias": "#010101"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ad-mosqueo",
+    "club_key": "AD Mosqueo",
+    "nombre_oficial_completo": "Asociación Deportiva Mosqueo",
+    "municipio": "Los Palacios y Villafranca",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Ruperta Batiburrillo Villaverde",
+    "estadio": {
+      "id": "estadio-municipal-marismas",
+      "nombre": "Estadio Municipal Marismas",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F1F603",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#F1F603",
+      "medias": "#000000"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "torreblanca-cf",
+    "club_key": "Torreblanca CF",
+    "nombre_oficial_completo": "Torreblanca Club de Fútbol",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Torreblanca",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Eulogio Garabato Bermejo",
+    "estadio": {
+      "id": "estadio-imd-los-canos-de-torreblanca",
+      "nombre": "IMD Los Caños de Torreblanca",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0165C7",
+      "pantalon": "#0165C7",
+      "medias": "#0165C7"
+    },
+    "equipador": "Musai",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-pedrera",
+    "club_key": "CD Pedrera",
+    "nombre_oficial_completo": "Club Deportivo Pedrera",
+    "municipio": "Pedrera",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Doroteo Chimichurri Cifuentes",
+    "estadio": {
+      "id": "estadio-municipal-de-deportes",
+      "nombre": "Estadio Municipal de Deportes",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#34D334",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Kedeke",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "palomares-cf",
+    "club_key": "Palomares CF",
+    "nombre_oficial_completo": "Palomares Club de Fútbol",
+    "municipio": "Palomares del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Leocadia Cuchufleta Saavedra",
+    "estadio": {
+      "id": "estadio-campo-de-futbol-palomares-del-rio",
+      "nombre": "Campo de Fútbol Palomares del Río",
+      "foto": "",
+      "aforo": 450,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FDF301",
+      "camiseta_secundario": "#209400",
+      "pantalon": "#209400",
+      "medias": "#209400"
+    },
+    "equipador": "Cejudo",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-alcala",
+    "club_key": "CD Alcalá",
+    "nombre_oficial_completo": "Club Deportivo Alcalá",
+    "municipio": "Alcalá de Guadaíra",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Olegario Estrafalario Bustamante",
+    "estadio": {
+      "id": "estadio-nuevo-estadio-ciudad-de-alcala",
+      "nombre": "Nuevo Estadio Ciudad de Alcalá",
+      "foto": "",
+      "aforo": 2800,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#010C54",
+      "pantalon": "#010C54",
+      "medias": "#010C54"
+    },
+    "equipador": "Gios",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-san-marcos",
+    "club_key": "CD San Marcos",
+    "nombre_oficial_completo": "Club Deportivo San Marcos",
+    "municipio": "El Saucejo",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Eufemia Pelmazo Navarrete",
+    "estadio": {
+      "id": "estadio-municipal-el-saucejo",
+      "nombre": "Estadio Municipal El Saucejo",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#CD0E1E",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-ventippo-casariche",
+    "club_key": "CD Ventippo Casariche",
+    "nombre_oficial_completo": "Club Deportivo Ventippo Casariche",
+    "municipio": "Casariche",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Froilán Chanchullo Somoza",
+    "estadio": {
+      "id": "municipal-de-casariche",
+      "nombre": "Municipal de Casariche",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#064D76",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#064D76",
+      "medias": "#064D76"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "osuna-bote-club",
+    "club_key": "Osuna Bote Club",
+    "nombre_oficial_completo": "Osuna Bote Club",
+    "municipio": "Osuna",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Sinforosa Majadería Aguilera",
+    "estadio": {
+      "id": "estadio-municipal-raul-carrosa",
+      "nombre": "Estadio Municipal Raúl Carrosa",
+      "foto": "",
+      "aforo": 3500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F73201",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#F73201"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-villaverde",
+    "club_key": "UD Villaverde",
+    "nombre_oficial_completo": "Unión Deportiva Villaverde",
+    "municipio": "Villaverde del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Anacleto Tiquismiquis Malagón",
+    "estadio": {
+      "id": "campo-municipal-de-villaverde-del-rio",
+      "nombre": "Campo Municipal de Villaverde del Río",
+      "foto": "",
+      "aforo": 350,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#017CC9",
+      "pantalon": "#017CC9",
+      "medias": "#017CC9"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+      {
+    "id": "lora-cf",
+    "club_key": "Lora CF",
+    "nombre_oficial_completo": "Lora Club de Fútbol",
+    "municipio": "Lora del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Plácido Paparruchas Íñiguez",
+    "estadio": {
+      "id": "campo-municipal-nuestra-senora-de-setefilla",
+      "nombre": "Campo Municipal Nuestra Señora de Setefilla",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#D61E37",
+      "pantalon": "#D61E37",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-arahal-balompie",
+    "club_key": "CD Arahal Balompié",
+    "nombre_oficial_completo": "Club Deportivo Arahal Balompié",
+    "municipio": "Arahal",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Morón y Marchena",
+    "presidente": "Brígida Albóndiga Urquijo",
+    "estadio": {
+      "id": "estadio-municipal-manolo-jimenez",
+      "nombre": "Estadio Municipal Manolo Jiménez",
+      "foto": "",
+      "aforo": 1070,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#1A59A0",
+      "pantalon": "#FFFFFF",
+      "medias": "#1A59A0"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-bellavista",
+    "club_key": "UD Bellavista",
+    "nombre_oficial_completo": "Unión Deportiva Bellavista",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Bellavista",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Nicomedes Patuleco Ribera",
+    "estadio": {
+      "id": "campo-eduardo-herrera",
+      "nombre": "Campo Eduardo Herrera",
+      "foto": "",
+      "aforo": 350,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#3A2A96",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#3A2A96",
+      "medias": "#3A2A96"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-montequinto",
+    "club_key": "CD Montequinto",
+    "nombre_oficial_completo": "Club Deportivo Montequinto",
+    "municipio": "Dos Hermanas",
+    "barrio_distrito_pedania": "Montequinto",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Melitona Zalamería Galván",
+    "estadio": {
+      "id": "campo-municipal-de-montequinto",
+      "nombre": "Campo Municipal de Montequinto",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0E7129",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#0E7129"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "camas-cf",
+    "club_key": "Camas CF",
+    "nombre_oficial_completo": "Camas Club de Fútbol",
+    "municipio": "Camas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Arquímedes Mojiganga Contreras",
+    "estadio": {
+      "id": "estadio-municipal-isidro-reguera",
+      "nombre": "Estadio Municipal Isidro Reguera",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0A4C94",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#0A4C94",
+      "medias": "#0A4C94"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-el-palmar-vereda-real",
+    "club_key": "CD El Palmar Vereda Real",
+    "nombre_oficial_completo": "Club Deportivo El Palmar Vereda Real",
+    "municipio": "El Palmar de Troya",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Celedonia Piporro Villalba",
+    "estadio": {
+      "id": "campo-municipal-de-deportes-el-palmar",
+      "nombre": "Campo Municipal de Deportes El Palmar",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F1EA28",
+      "camiseta_secundario": "#2487C8",
+      "pantalon": "#F1EA28",
+      "medias": "#F1EA28"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-el-palmar-vereda-real",
+    "club_key": "CD El Palmar Vereda Real",
+    "nombre_oficial_completo": "Unión Deportiva Morón Club de Fútbol",
+    "municipio": "El Palmar de Troya",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Morón y Marchena",
+    "presidente": "Calixto Babieca Echeverría",
+    "estadio": {
+      "id": "alameda-complejo-deportivo",
+      "nombre": "Alameda Complejo Deportivo",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#C72E28",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#2C3781",
+      "medias": "#2C3781"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ecija-balompie",
+    "club_key": "Écija Balompié",
+    "nombre_oficial_completo": "Écija Balompié",
+    "municipio": "El Palmar de Troya",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca de Écija",
+    "presidente": "Baldomera Cháchara Montoya",
+    "estadio": {
+      "id": "estadio-municipal-san-pablo",
+      "nombre": "Estadio Municipal San Pablo",
+      "foto": "",
+      "aforo": 3500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000F70",
+      "camiseta_secundario": "#000F70",
+      "pantalon": "#FFFFFF",
+      "medias": "#000F70"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 3,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-los-palacios-cf",
+    "club_key": "CD Los Palacios CF",
+    "nombre_oficial_completo": "Club Deportivo Los Palacios Club de Fútbol",
+    "municipio": "Los Palacios y Villafranca",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Agapito Escarabajo Castellanos",
+    "estadio": {
+      "id": "campo-de-futbol-san-sebastian",
+      "nombre": "Campo de Fútbol San Sebastián",
+      "foto": "",
+      "aforo": 350,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#D3241B",
+      "camiseta_secundario": "#D3241B",
+      "pantalon": "#0351C5",
+      "medias": "#F7F10A"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "la-liara-balompie",
+    "club_key": "La Liara Balompié",
+    "nombre_oficial_completo": "La Liara Balompié",
+    "municipio": "Los Palacios y Villafranca",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Serapia Galimatías Delgadillo",
+    "estadio": {
+      "id": "campo-municipal-marismas",
+      "nombre": "Campo Municipal Marismas",
+      "foto": "",
+      "aforo": 2500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#037D03",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#037D03",
+      "medias": "#037D03"
+    },
+    "equipador": "Nike",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "pd-rociera",
+    "club_key": "PD Rociera",
+    "nombre_oficial_completo": "Peña Deportiva Rociera",
+    "municipio": "Dos Hermanas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Toribio Mingote Barroso",
+    "estadio": {
+      "id": "estadio-municipal-manuel-adame-bruna",
+      "nombre": "Estadio Municipal Manuel Adame Bruña",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F6E601",
+      "camiseta_secundario": "#164F8F",
+      "pantalon": "#164F8F",
+      "medias": "#164F8F"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "calavera-cf",
+    "club_key": "Calavera CF",
+    "nombre_oficial_completo": "Calavera Club de Fútbol",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Puerta Osario",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Hilaria Mondongo Aranda",
+    "estadio": {
+      "id": "instalaciones-deportivas-hesperides",
+      "nombre": "Instalaciones Deportivas Hespérides",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ad-cerro-del-aguila",
+    "club_key": "AD Cerro del Águila",
+    "nombre_oficial_completo": "Amigos Deportivos Cerro del Águila",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "El Cerro del Águila",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Nemesio Chapuza Solórzano",
+    "estadio": {
+      "id": "centro-deportivo-hytasa",
+      "nombre": "Centro Deportivo Hytasa",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#1E0B5C",
+      "camiseta_secundario": "#E43109",
+      "pantalon": "#1E0B5C",
+      "medias": "#1E0B5C"
+    },
+    "equipador": "Mercury",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-demo",
+    "club_key": "CD Demo",
+    "nombre_oficial_completo": "Club Deportivo Demo",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "San Jerónimo",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Trifonia Zopenco Llamazares",
+    "estadio": {
+      "id": "campo-joaquin-clavijo-garcia",
+      "nombre": "Campo Joaquín Clavijo García",
+      "foto": "",
+      "aforo": 450,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#C13839",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#C13839"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-fuentes",
+    "club_key": "CD Fuentes",
+    "nombre_oficial_completo": "Club Deportivo Fuentes",
+    "municipio": "Fuentes de Andalucía",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca de Écija",
+    "presidente": "Crisóstomo Cachivache Pereyra",
+    "estadio": {
+      "id": "campo-de-futbol-el-barrancon",
+      "nombre": "Campo de Fútbol El Barrancón",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#37782A",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Kelme",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "estrella-san-agustin-cf",
+    "club_key": "Estrella San Agustín CF",
+    "nombre_oficial_completo": "Estrella San Agustín Club de Fútbol",
+    "municipio": "Alcalá de Guadaíra",
+    "barrio_distrito_pedania": "Rabesa",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Venancia Tontaina Carrasco",
+    "estadio": {
+      "id": "estadio-municipal-de-rabesa",
+      "nombre": "Estadio Municipal de Rabesa",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#004B96",
+      "pantalon": "#004B96",
+      "medias": "#004B96"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ad-nervion",
+    "club_key": "AD Nervión",
+    "nombre_oficial_completo": "Club Deportivo Asociación Deportiva Nervión",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Nervión",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Clodomiro Patatús Zambrano",
+    "estadio": {
+      "id": "centro-deportivo-antonio-puerta",
+      "nombre": "Centro Deportivo Antonio Puerta",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0971AD",
+      "pantalon": "#FFFFFF",
+      "medias": "#0971AD"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "la-motilla-fc",
+    "club_key": "La Motilla FC",
+    "nombre_oficial_completo": "La Motilla Fútbol Club",
+    "municipio": "Dos Hermanas",
+    "barrio_distrito_pedania": "La Motilla",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Eulalia Mazacote Figueroa",
+    "estadio": {
+      "id": "la-motilla-municipal",
+      "nombre": "La Motilla Municipal",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7D403",
+      "camiseta_secundario": "#0402C9",
+      "pantalon": "#0402C9",
+      "medias": "#F7D403"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cdf-herrera",
+    "club_key": "CDF Herrera",
+    "nombre_oficial_completo": "Club Deportivo de Fútbol Herrera",
+    "municipio": "Herrera",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Zacarías Perniles Valcárcel",
+    "estadio": {
+      "id": "polideportivo-municipal-estadio-juan-benjumea",
+      "nombre": "Polideportivo Municipal Estadio Juan Benjumea",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#DC1011",
+      "camiseta_secundario": "#201B8F",
+      "pantalon": "#201B8F",
+      "medias": "#DC1011"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "club-atletico-algabeno",
+    "club_key": "C.A. Algabeño",
+    "nombre_oficial_completo": "Club Atlético Algabeño",
+    "municipio": "La Algaba",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Gumersinda Batata Legazpi",
+    "estadio": {
+      "id": "atletico-algabeno-municipal",
+      "nombre": "Atlético Algabeño Municipal",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#66C0EC",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#66C0EC",
+      "medias": "#66C0EC"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-minas",
+    "club_key": "CD Minas",
+    "nombre_oficial_completo": "Club Deportivo Minas",
+    "municipio": "Villanueva del Río y Minas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Tiburcio Gambitero Soler",
+    "estadio": {
+      "id": "campo-municipal-san-fernando",
+      "nombre": "Campo Municipal San Fernando",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F6C900",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#F6C900"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-aznalcazar",
+    "club_key": "CD Aznalcázar",
+    "nombre_oficial_completo": "Club Deportivo Aznalcázar",
+    "municipio": "Aznalcázar",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Pánfila Farándula Echagüe",
+    "estadio": {
+      "id": "estadio-municipal-jose-ponce-roman",
+      "nombre": "Estadio Municipal José Ponce Román",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#02009C",
+      "camiseta_secundario": "#E60103",
+      "pantalon": "#E60103",
+      "medias": "#E60103"
+    },
+    "equipador": "Strio",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "club-atletico-olivarense",
+    "club_key": "Atlético Olivarense",
+    "nombre_oficial_completo": "Club Atlético Olivarense",
+    "municipio": "Olivares",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Valeriano Carcamal Basterra",
+    "estadio": {
+      "id": "estadio-santa-gema",
+      "nombre": "Estadio Santa Gema",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#CE261C",
+      "pantalon": "#000000",
+      "medias": "#CE261C"
+    },
+    "equipador": "Strio",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "benacazon-cf",
+    "club_key": "Benacazón CF",
+    "nombre_oficial_completo": "Benacazón Club de Fútbol",
+    "municipio": "Benacazón",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Restituta Tanganilla Cárdenas",
+    "estadio": {
+      "id": "guadiamar-estadio-municipal",
+      "nombre": "Guadiamar Estadio Municipal",
+      "foto": "",
+      "aforo": 600,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#04C9F5",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "jd-valencina",
+    "club_key": "JD Valencina",
+    "nombre_oficial_completo": "Juventud Deportiva Valencina",
+    "municipio": "Valencina de la Concepción",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Sabino Escabeche Maluenda",
+    "estadio": {
+      "id": "polideportivo-municipal-diego-de-paz-pazo",
+      "nombre": "Polideportivo Municipal Diego de Paz Pazo",
+      "foto": "",
+      "aforo": 175,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0B16BF",
+      "pantalon": "#0B16BF",
+      "medias": "#0B16BF"
+    },
+    "equipador": "Joma",
+    "estado": "Historico",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "vistahermosa-cf",
+    "club_key": "Vistahermosa CF",
+    "nombre_oficial_completo": "Vistahermosa Club de Fútbol",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Valdezorras",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Presentación Mamarracho Olivares",
+    "estadio": {
+      "id": "centro-deportivo-vistahermosa",
+      "nombre": "Centro Deportivo Vistahermosa",
+      "foto": "",
+      "aforo": 240,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0101A5",
+      "camiseta_secundario": "#7B0101",
+      "pantalon": "#0101A5",
+      "medias": "#0101A5"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "puebla-cf",
+    "club_key": "Puebla CF",
+    "nombre_oficial_completo": "Puebla Club de Fútbol",
+    "municipio": "La Puebla del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Eutiquio Besugo Zúñiga",
+    "estadio": {
+      "id": "san-sebastian-puebla-del-rio",
+      "nombre": "San Sebastián Puebla del Río",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#010081",
+      "camiseta_secundario": "#FF0000",
+      "pantalon": "#010081",
+      "medias": "#FF0000"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "espantinas-cf",
+    "club_key": "Espartinas CF",
+    "nombre_oficial_completo": "Espartinas Club de Fútbol",
+    "municipio": "Espartinas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Teodosia Zaragüeta Paredes",
+    "estadio": {
+      "id": "estadio-municipal-inma-gabarro-romero",
+      "nombre": "Estadio Municipal Inma Gabarro Romero",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#134185",
+      "pantalon": "#134185",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Mercury",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-loreto",
+    "club_key": "UD Loreto",
+    "nombre_oficial_completo": "Unión Deportiva Loreto",
+    "municipio": "San Juan de Aznalfarache",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Celso Mojón Riquelme",
+    "estadio": {
+      "id": "campo-municipal-loreto",
+      "nombre": "Campo Municipal Loreto",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#158BC0",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#158BC0",
+      "medias": "#222F5B"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "atletico-sanlucar",
+    "club_key": "Atlético Sanlúcar",
+    "nombre_oficial_completo": "Atlético Sanlúcar Club de Fútbol",
+    "municipio": "Sanlúcar la Mayor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Nicanora Pandereta Ibáñez",
+    "estadio": {
+      "id": "estadio-principe-de-asturias",
+      "nombre": "Estadio Príncipe de Asturias",
+      "foto": "",
+      "aforo": 811,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#023FBD",
+      "pantalon": "#023FBD",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "triana-cf",
+    "club_key": "Triana CF",
+    "nombre_oficial_completo": "Triana Club de Fútbol",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Triana",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Arsenio Churrete Villalonga",
+    "estadio": {
+      "id": "instalaciones-deportivas-charco-de-la-pava",
+      "nombre": "Instalaciones Deportivas Charco de la Pava",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#D7313A",
+      "camiseta_secundario": "#2D292D",
+      "pantalon": "#2D292D",
+      "medias": "#D7313A"
+    },
+    "equipador": "Kelme",
+    "estado": "Activo",
+    "estrellas": 2,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-gelves",
+    "club_key": "CD Gelves",
+    "nombre_oficial_completo": "Club Deportivo Gelves",
+    "municipio": "Gelves",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Acracia Garbanzo Santillana",
+    "estadio": {
+      "id": "estadio-municipal-eritana",
+      "nombre": "Estadio Municipal Eritaña",
+      "foto": "",
+      "aforo": 150,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#DC1D24",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#DC1D24"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "camino-viejo-cf",
+    "club_key": "Camino Viejo CF",
+    "nombre_oficial_completo": "Camino Viejo Club de Fútbol",
+    "municipio": "Tomares",
+    "barrio_distrito_pedania": "Camino Viejo",
+    "comarca": "Aljarafe",
+    "presidente": "Macario Pelagatos Ordoñez",
+    "estadio": {
+      "id": "estadio-municipal-jose-moreno",
+      "nombre": "Estadio Municipal José Moreno",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F6DA01",
+      "camiseta_secundario": "#01328E",
+      "pantalon": "#01328E",
+      "medias": "#01328E"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cmd-san-juan",
+    "club_key": "CMD San Juan",
+    "nombre_oficial_completo": "Centro Municipal de Deportes San Juan",
+    "municipio": "San Juan de Aznalfarache",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Sinforiano Cencerrada Urrutia",
+    "estadio": {
+      "id": "estadio-municipal-primero-de-mayo",
+      "nombre": "Estadio Municipal Primero de Mayo",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7C20F",
+      "camiseta_secundario": "#0F45A9",
+      "pantalon": "#0F45A9",
+      "medias": "#F7C20F"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "campana-balompie",
+    "club_key": "Campana Balompié",
+    "nombre_oficial_completo": "Campana Balompié",
+    "municipio": "La Campana",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Carmona",
+    "presidente": "Ciriaco Botarate Alcázar",
+    "estadio": {
+      "id": "estadio-municipal-miguel-cabello-caballero",
+      "nombre": "Estadio Municipal Miguel Cabello Caballero",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F50004",
+      "camiseta_secundario": "#030187",
+      "pantalon": "#030187",
+      "medias": "#F50004"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "villafranco-cf",
+    "club_key": "Villafranco CF",
+    "nombre_oficial_completo": "Villafranco Club de Fútbol",
+    "municipio": "Isla Mayor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Fidela Morriña Ceballos",
+    "estadio": {
+      "id": "estadio-rafael-beca",
+      "nombre": "Estadio Rafael Beca",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFF00",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#FFFF00"
+    },
+    "equipador": "Strio",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "atletico-villanueva",
+    "club_key": "Atlético Villanueva",
+    "nombre_oficial_completo": "Atlético Club Villanueva",
+    "municipio": "Villanueva del Ariscal",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Basilio Esparragón Pedrosa",
+    "estadio": {
+      "id": "estadio-padre-miguel-caballero",
+      "nombre": "Estadio Padre Miguel Caballero",
+      "foto": "",
+      "aforo": 150,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#BA0411",
+      "camiseta_secundario": "#47387C",
+      "pantalon": "#47387C",
+      "medias": "#47387C"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cdf-cazalla",
+    "club_key": "CDF Cazalla",
+    "nombre_oficial_completo": "Club Deportivo de Fútbol Cazalla Sierra",
+    "municipio": "Cazalla de la Sierra",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Cesárea Desbarajuste Figueroa",
+    "estadio": {
+      "id": "estadio-municipal-el-moro",
+      "nombre": "Estadio Municipal El Moro",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#30661F",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-penaflor",
+    "club_key": "CD Peñaflor",
+    "nombre_oficial_completo": "Club Deportivo Peñaflor",
+    "municipio": "Peñaflor",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Telesforo Candonga Albarrán",
+    "estadio": {
+      "id": "polideportivo-municipal-de-penaflor",
+      "nombre": "Polideportivo Municipal de Peñaflor",
+      "foto": "",
+      "aforo": 125,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7F605",
+      "camiseta_secundario": "#0000F6",
+      "pantalon": "#0000F6",
+      "medias": "#F7F605"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "guadalcanal-cd",
+    "club_key": "Guadalcanal CD",
+    "nombre_oficial_completo": "Guadalcanal Club Deportivo",
+    "municipio": "Guadalcanal",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Aquilina Sopapo Berruguete",
+    "estadio": {
+      "id": "el-coso-estadio-municipal",
+      "nombre": "El Coso Estadio Municipal",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#E00101",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#E00101",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-constantina",
+    "club_key": "UD Constantina",
+    "nombre_oficial_completo": "Unión Deportiva Constantina",
+    "municipio": "Constantina",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Floro Chambón Cazorla",
+    "estadio": {
+      "id": "los-pinos-municipal",
+      "nombre": "Los Pinos Municipal",
+      "foto": "",
+      "aforo": 350,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#E90317",
+      "camiseta_secundario": "#0D45BC",
+      "pantalon": "#0D45BC",
+      "medias": "#E90317"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "alcala-del-rio-cf",
+    "club_key": "Alcalá del Río CF",
+    "nombre_oficial_completo": "Alcalá del Río Club de Fútbol",
+    "municipio": "Alcalá del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Consolación Chirimbolo Dávila",
+    "estadio": {
+      "id": "campo-municipal-de-alcala-del-rio",
+      "nombre": "Campo Municipal de Alcalá del Río",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0300A4",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#0300A4"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "brenes-balompié",
+    "club_key": "Brenes Balompié",
+    "nombre_oficial_completo": "Brenes Balompié",
+    "municipio": "Brenes",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Eleuterio Zarrapastroso Elcano",
+    "estadio": {
+      "id": "estadio-municipal-de-brenes",
+      "nombre": "Estadio Municipal de Brenes",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0103EE",
+      "camiseta_secundario": "#F30102",
+      "pantalon": "#0103EE",
+      "medias": "#0103EE"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-cantillana",
+    "club_key": "CD Cantillana",
+    "nombre_oficial_completo": "Club Deportivo Cantillana",
+    "municipio": "Cantillana",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Severiana Pelotillera Frías",
+    "estadio": {
+      "id": "campo-municipal-de-cantillana",
+      "nombre": "Campo Municipal de Cantillana",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#383AA6",
+      "camiseta_secundario": "#F50003",
+      "pantalon": "#383AA6",
+      "medias": "#383AA6"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-burguillos",
+    "club_key": "CD Burguillos",
+    "nombre_oficial_completo": "Club Deportivo Burguillos",
+    "municipio": "Burguillos",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Honorio Mangurrino Gálvez",
+    "estadio": {
+      "id": "campo-de-futbol-municipal-de-burguillos-francisco-lozano",
+      "nombre": "Campo de Fútbol Municipal de Burguillos Francisco Lozano",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#CE1B0F",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#0F3555",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Puma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-priorato-juventud",
+    "club_key": "CD Priorato Juventud",
+    "nombre_oficial_completo": "Club Deportivo Priorato Juventud de Fútbol",
+    "municipio": "Lora del Río",
+    "barrio_distrito_pedania": "El Priorato",
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Asunción Carantoña Heredia",
+    "estadio": {
+      "id": "san-isidro-polideportivo-municipal",
+      "nombre": "San Isidro Polideportivo Municipal",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#4E00F7",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#4E00F7"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-el-pedroso",
+    "club_key": "CD El Pedroso",
+    "nombre_oficial_completo": "Club Deportivo El Pedroso",
+    "municipio": "El Pedroso",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Asunción Carantoña Heredia",
+    "estadio": {
+      "id": "polideportivo-municipal-el-pedroso",
+      "nombre": "Polideportivo Municipal El Pedroso",
+      "foto": "",
+      "aforo": 220,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000093",
+      "camiseta_secundario": "#F7F701",
+      "pantalon": "#000093",
+      "medias": "#000093"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "atletico-alcolea-del-rio-cf",
+    "club_key": "Atlético Alcolea del Río CF",
+    "nombre_oficial_completo": "Club Deportivo Alcolea del Río Fútbol Club",
+    "municipio": "Alcolea del Río",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Bibiana Farfolla Jaúregui",
+    "estadio": {
+      "id": "campo-de-futbol-municipal-antonio-perez-hidalgo",
+      "nombre": "Campo de Fútbol Municipal Antonio Pérez Hidalgo",
+      "foto": "",
+      "aforo": 280,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-san-nicolas-del-puerto",
+    "club_key": "UD San Nicolás del Puerto",
+    "nombre_oficial_completo": "Unión Deportiva San Nicolás del Puerto",
+    "municipio": "San Nicolás del Puerto",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Crispín Papanatas Lara",
+    "estadio": {
+      "id": "municipal-rafael-mato-garcia",
+      "nombre": "Municipal Rafael Mato García",
+      "foto": "",
+      "aforo": 150,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#A9FB04",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "cd-coronil",
+    "club_key": "CD Coronil",
+    "nombre_oficial_completo": "Club Deportivo Coronil",
+    "municipio": "El Coronil",
+    "barrio_distrito_pedania": null,
+    "comarca": "Bajo Guadalquivir",
+    "presidente": "Visitación Chanfaina Maldonado",
+    "estadio": {
+      "id": "campo-municipal-de-el-coronil",
+      "nombre": "Campo Municipal de El Coronil",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#17A030",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
   }
 ]

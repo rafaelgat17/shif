@@ -1,3 +1,5 @@
+Ver ADENDA_v2.md, que prevalece sobre este documento.
+
 # Sevilla Hispalis Imperial Fútbol - Documento de especificaciones
 
 **Subtítulo:** Sangre, sudor y albero  

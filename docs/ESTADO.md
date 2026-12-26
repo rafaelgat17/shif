@@ -1,0 +1,54 @@
+# Estado del proyecto SHIF
+
+**Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
+**Stack:** React + Vite + TypeScript.
+**Última actualización:** Fase 3.5 (sincronización de documentación).
+
+## Fases completadas (0 a 3.5)
+
+- **Fase 0:** Auditoría inicial del proyecto y creación de documentación base (`docs/ESPECIFICACIONES.md`, `docs/HOJA_DE_RUTA.md`).
+- **Fase 1:** Correcciones del menú principal: barra superior, aviso de copyright y pantalla de carga.
+- **Fase 2:** Fondo dinámico diagonal con perspectiva (`FondoAeroAnimado` / estilos de interfaz).
+- **Fase 3:** Barra de noticias de prensa con archivo editable (`public/data/noticias.json` y `src/data/noticias.ts`).
+- **Fase 3.5:** Sincronización de documentación. Se añadió el aviso de precedencia al inicio de `docs/ESPECIFICACIONES.md`, se creó este `docs/ESTADO.md` y se verificaron los choques entre el código base existente y `docs/ADENDA_v2.md` (sin modificar código).
+
+## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
+
+- `src/data/clubes.json` ya sigue el esquema v2, pero `src/types/juego.ts` conserva campos eliminados (`ano_fundacion`, `estadio.direccion`, `colores_equipacion`) y le faltan `id`, `estadio.id`, `estadio.foto`, `escudo` y `curiosidades`.
+- `src/types/juego.ts` define `JugadorPlantilla` con 6 atributos y `salarioSemanal`; la adenda exige 8 atributos (`velocidad`, `resistencia`, `agresividad`, `regate`, `pase`, `tiro`, `entrada`, `porteria`) y sueldo anual/mensual.
+- `TacticaFormacion` omite `4-5-1` (incluida en la sección 11.2 de la adenda).
+- `src/engine/guardado.ts` usa `localStorage` en lugar de IndexedDB (`localforage` ya está instalado en `package.json`).
+
+## Hoja de ruta pendiente (sección 17 de ADENDA_v2.md)
+
+| Orden | Fase | Contenido | Estado |
+|---|---|---|---|
+| 1 | 3.5 | Sincronizar la documentación (sin tocar código) | Completada |
+| 2 | 4 | Sistema de diseño y componentes (React) | Pendiente |
+| 3 | 5 | Filtros globales: paleta, tramado y CRT | Pendiente |
+| 4 | 6 | Opciones funcionales y audio breakbeat | Pendiente |
+| 5 | 7 | Pantalla de carga con mapa dorado | Pendiente |
+| 6 | 8A | Datos de clubes y divisiones | Pendiente |
+| 7 | 8B | Generador de jugadores | Pendiente |
+| 8 | 9 | Base de datos: divisiones y fichas | Pendiente |
+| 9 | 10 | Extras de la base de datos | Pendiente |
+| 10 | 11 | Guardado y Cargar partida | Pendiente |
+| 11 | 12 | Liga Manager: inicio, roles y calendario | Pendiente |
+| 12 | 13 | Plantilla y estadísticas | Pendiente |
+| 13 | 14 | Alineación y tácticas | Pendiente |
+| 14 | 15 | Motor de simulación | Pendiente |
+| 15 | 16 | Modo texto en vivo | Pendiente |
+| 16 | 17A | Ascensos, descensos y play-offs | Pendiente |
+| 17 | 17B | Copa Hispalis, premios y palmarés | Pendiente |
+| 18 | 17C | Cierre de temporada: evolución, retiros y relevo | Pendiente |
+| 19 | 18A | Economía y despido | Pendiente |
+| 20 | 18B | Estadio | Pendiente |
+| 21 | 19 | Fichajes, contratos y mercado | Pendiente |
+| 22 | 20A | Empleados y entrenamiento | Pendiente |
+| 23 | 20B | Cantera | Pendiente |
+| 24 | 21 | Partidos amistosos | Pendiente |
+| 25 | 22 | Escena 3D base | Pendiente |
+| 26 | 23A | Director de escena y modo resumen | Pendiente |
+| 27 | 23B | Partido 3D interactivo | Pendiente |
+| 28 | 24 | Pulido, equilibrado y pruebas finales | Pendiente |
+| 29 | 25 | Extras opcionales: Supercopa y derbis | Pendiente |
