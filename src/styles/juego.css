@@ -497,14 +497,6 @@ body,
   gap: 8px;
 }
 
-.boton-aero-icono {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 18px;
-  font-size: 12px;
-}
-
 .boton-aero:hover,
 .boton-aero--activo {
   transform: translateX(6px) scale(1.025);

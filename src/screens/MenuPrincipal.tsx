@@ -31,42 +31,36 @@ interface MenuPrincipalProps {
 const OPCIONES_MENU: {
   id: OpcionMenuPrincipal;
   etiqueta: string;
-  icono: string;
   descripcion: string;
   variante?: "principal" | "salir";
 }[] = [
   {
     id: "nueva_partida",
     etiqueta: "NUEVA PARTIDA",
-    icono: "⚽",
     descripcion:
       "Elige tu club en la provincia de Sevilla, firma tu contrato y conquista la gloria.",
   },
   {
     id: "cargar_partida",
     etiqueta: "CARGAR PARTIDA",
-    icono: "💾",
     descripcion:
       "Gestiona las ranuras guardadas en localStorage o importa/exporta un .json.",
   },
   {
     id: "base_datos",
     etiqueta: "BASE DE DATOS",
-    icono: "📖",
     descripcion:
       "Enciclopedia visual de clubes de Sevilla: escudos, equipaciones y estadios.",
   },
   {
     id: "opciones",
     etiqueta: "OPCIONES",
-    icono: "⚙",
     descripcion:
       "Configura volumen SFX/música, velocidad de simulación, CRT, Bayer y divisa.",
   },
   {
     id: "salir",
     etiqueta: "SALIR",
-    icono: "⏻",
     descripcion:
       "Finaliza la sesión actual y apaga el terminal de gestión deportiva.",
     variante: "salir",
@@ -79,7 +73,7 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
   onActualizarOpciones,
   onIniciarPartida,
 }) => {
-  const [indiceActivo, setIndiceActivo] = useState<number>(0);
+  const [indiceActivo, setIndiceActivo] = useState<number | null>(null);
   const [vistaModal, setVistaModal] = useState<OpcionMenuPrincipal | null>(
     null
   );
@@ -122,17 +116,22 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
       if (e.key === "ArrowDown") {
         e.preventDefault();
         sonarHover();
-        setIndiceActivo((prev) => (prev + 1) % OPCIONES_MENU.length);
+        setIndiceActivo((prev) =>
+          prev === null ? 0 : (prev + 1) % OPCIONES_MENU.length
+        );
       } else if (e.key === "ArrowUp") {
         e.preventDefault();
         sonarHover();
         setIndiceActivo(
-          (prev) => (prev - 1 + OPCIONES_MENU.length) % OPCIONES_MENU.length
+          (prev) =>
+            prev === null
+              ? OPCIONES_MENU.length - 1
+              : (prev - 1 + OPCIONES_MENU.length) % OPCIONES_MENU.length
         );
       } else if (e.key === "Enter") {
         e.preventDefault();
         sonarClick();
-        abrirOpcion(OPCIONES_MENU[indiceActivo].id);
+        abrirOpcion(OPCIONES_MENU[indiceActivo ?? 0].id);
       }
     };
 
@@ -334,17 +333,17 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
             <BotonAero
               key={op.id}
               etiqueta={op.etiqueta}
-              icono={op.icono}
               variante={op.variante}
               activo={indiceActivo === idx && !vistaModal}
               onMouseEnter={() => setIndiceActivo(idx)}
+              onMouseLeave={() => setIndiceActivo(null)}
               onClick={() => abrirOpcion(op.id)}
             />
           ))}
         </nav>
 
         <div className="panel-info-menu">
-          {OPCIONES_MENU[indiceActivo].descripcion}
+          {OPCIONES_MENU[indiceActivo ?? 0].descripcion}
         </div>
       </div>
 

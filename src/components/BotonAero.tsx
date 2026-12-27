@@ -6,9 +6,9 @@ interface BotonAeroProps {
   onClick: () => void;
   variante?: "principal" | "salir";
   subetiqueta?: string;
-  icono?: string;
   activo?: boolean;
   onMouseEnter?: () => void;
+  onMouseLeave?: () => void;
 }
 
 export const BotonAero: React.FC<BotonAeroProps> = ({
@@ -16,9 +16,9 @@ export const BotonAero: React.FC<BotonAeroProps> = ({
   onClick,
   variante = "principal",
   subetiqueta,
-  icono,
   activo = false,
   onMouseEnter,
+  onMouseLeave,
 }) => {
   const claseVariante = variante === "salir" ? "boton-aero--salir" : "";
   const claseActivo = activo ? "boton-aero--activo" : "";
@@ -31,17 +31,13 @@ export const BotonAero: React.FC<BotonAeroProps> = ({
         sonarHover();
         if (onMouseEnter) onMouseEnter();
       }}
+      onMouseLeave={onMouseLeave}
       onClick={() => {
         sonarClick();
         onClick();
       }}
     >
       <span className="boton-aero-texto">
-        {icono && (
-          <span className="boton-aero-icono" aria-hidden="true">
-            {icono}
-          </span>
-        )}
         <span>{etiqueta}</span>
         {subetiqueta && (
           <span
