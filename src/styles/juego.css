@@ -370,6 +370,7 @@ body,
   height: 600px;
   object-fit: cover;
   z-index: 5;
+  background-color: #000000;
 }
 
 .velo-blanco-brillante {

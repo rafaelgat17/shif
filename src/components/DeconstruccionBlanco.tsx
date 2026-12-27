@@ -28,31 +28,33 @@ export const DeconstruccionBlanco: React.FC<DeconstruccionBlancoProps> = ({
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const cols = Math.ceil(800 / tamanoBloque);
-    const rows = Math.ceil(600 / tamanoBloque);
-
-    // Cada celda tiene un instante de inicio (0..1) dentro de la ventana de disolución
+    const ancho = canvas.width;
+    const alto = canvas.height;
+    const cols = Math.ceil(ancho / tamanoBloque);
+    const rows = Math.ceil(alto / tamanoBloque);
     const celdas: {
       col: number;
       row: number;
       inicio: number;
       duracion: number;
-      pasoExtra: number;
+      semilla: number;
     }[] = [];
 
-    for (let r = 0; r < rows; r++) {
-      for (let c = 0; c < cols; c++) {
-        // Mezcla de aleatoriedad y ligero barrido para que se sienta vivo y retro
-        const aleatorio = Math.random();
-        const barrido = (c / cols) * 0.22 + (r / rows) * 0.12;
-        const inicio = Math.max(0, Math.min(0.75, aleatorio * 0.72 + barrido * 0.25));
-        const duracion = 0.14 + Math.random() * 0.14;
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < cols; col++) {
+        const x = (col + 0.5) / cols - 0.5;
+        const y = (row + 0.5) / rows - 0.5;
+        const distanciaCentro = Math.sqrt(x * x + y * y) / Math.SQRT1_2;
+        const ondaDiagonal = ((col / cols + row / rows) / 2) * 0.08;
         celdas.push({
-          col: c,
-          row: r,
-          inicio,
-          duracion,
-          pasoExtra: Math.random() > 0.5 ? 1 : 0,
+          col,
+          row,
+          inicio: Math.min(
+            0.62,
+            distanciaCentro * 0.42 + ondaDiagonal + Math.random() * 0.12
+          ),
+          duracion: 0.24 + Math.random() * 0.12,
+          semilla: Math.random(),
         });
       }
     }
@@ -76,43 +78,80 @@ export const DeconstruccionBlanco: React.FC<DeconstruccionBlancoProps> = ({
         return;
       }
 
-      const progresoGlobal = (ahora - inicioDisolucion) / duracionDisolucionMs;
+      const progresoGlobal = Math.max(
+        0,
+        (ahora - inicioDisolucion) / duracionDisolucionMs
+      );
 
       if (progresoGlobal >= 1) {
-        ctx.clearRect(0, 0, 800, 600);
+        ctx.clearRect(0, 0, ancho, alto);
         completado = true;
         onTerminar();
         return;
       }
 
-      ctx.clearRect(0, 0, 800, 600);
-      ctx.fillStyle = "#ffffff";
+      ctx.clearRect(0, 0, ancho, alto);
 
       for (let i = 0; i < celdas.length; i++) {
         const celda = celdas[i];
         const t = (progresoGlobal - celda.inicio) / celda.duracion;
+        const x = celda.col * tamanoBloque;
+        const y = celda.row * tamanoBloque;
+        const anchoCelda = Math.min(tamanoBloque, ancho - x);
+        const altoCelda = Math.min(tamanoBloque, alto - y);
 
-        if (t >= 1) {
-          // Celda ya deconstruida / eliminada
+        if (t < 0) {
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(x, y, anchoCelda, altoCelda);
           continue;
         }
 
-        const x0 = celda.col * tamanoBloque;
-        const y0 = celda.row * tamanoBloque;
+        if (t < 0.62) {
+          const apertura = 1 - t / 0.62;
+          const anchoBloque = Math.max(2, anchoCelda * apertura);
+          const altoBloque = Math.max(2, altoCelda * apertura);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(
+            x + (anchoCelda - anchoBloque) / 2,
+            y + (altoCelda - altoBloque) / 2,
+            anchoBloque,
+            altoBloque
+          );
+        }
 
-        if (t <= 0) {
-          ctx.fillRect(x0, y0, tamanoBloque, tamanoBloque);
-        } else {
-          // Deconstrucción escalonada en píxeles (fragmentación rápida del bloque)
-          const restante = 1 - t;
-          const altoActual = Math.max(2, Math.round(tamanoBloque * restante));
-          const anchoActual = Math.max(2, Math.round(tamanoBloque * (0.55 + 0.45 * restante)));
-          const offsetX = Math.floor((tamanoBloque - anchoActual) / 2);
-          const offsetY = celda.pasoExtra === 0 ? 0 : tamanoBloque - altoActual;
-
-          ctx.fillRect(x0 + offsetX, y0 + offsetY, anchoActual, altoActual);
+        if (t > 0.08 && t < 0.82) {
+          const intensidad = 1 - Math.abs(t - 0.42) / 0.4;
+          const tamanoChispa = Math.max(2, Math.round(tamanoBloque * 0.24));
+          const desplazamiento = Math.round(
+            (celda.semilla - 0.5) * tamanoBloque * 0.7
+          );
+          ctx.globalAlpha = Math.max(0, intensidad) * 0.9;
+          ctx.fillStyle = celda.semilla > 0.5 ? "#00eaff" : "#ff3cbe";
+          ctx.fillRect(
+            x + Math.max(0, (anchoCelda - tamanoChispa) / 2 + desplazamiento),
+            y + Math.max(0, (altoCelda - tamanoChispa) / 2),
+            tamanoChispa,
+            tamanoChispa
+          );
+          ctx.globalAlpha = 1;
         }
       }
+
+      const lineaBarrido = progresoGlobal * alto;
+      ctx.globalAlpha = 0.8;
+      ctx.fillStyle = "#00eaff";
+      ctx.fillRect(0, lineaBarrido - 2, ancho, 3);
+      ctx.globalAlpha = 0.9;
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, lineaBarrido - 1, ancho, 1);
+      ctx.globalAlpha = 1;
+
+      ctx.globalAlpha = 0.12;
+      ctx.fillStyle = "#001060";
+      for (let y = 2; y < alto; y += 4) {
+        ctx.fillRect(0, y, ancho, 1);
+      }
+      ctx.globalAlpha = 1;
 
       rafId = window.requestAnimationFrame(dibujarFrame);
     };
