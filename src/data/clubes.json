@@ -2050,5 +2050,275 @@
     "estrellas": 0.5,
     "escudo": "",
     "curiosidades": []
+  },
+    {
+    "id": "badolatosa-cf",
+    "club_key": "Badolatosa CF",
+    "nombre_oficial_completo": "Badolatosa Club de Fútbol",
+    "municipio": "Badolatosa",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Rufino Zangolotino Nájera",
+    "estadio": {
+      "id": "jose-candelario-estadio-municipal",
+      "nombre": "José Candelario Estadio Municipal",
+      "foto": "",
+      "aforo": 270,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0A0368",
+      "pantalon": "#0A0368",
+      "medias": "#509BF7"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/badolatosa_cf.png",
+    "curiosidades": []
+  },
+    {
+    "id": "paradas-balompie",
+    "club_key": "Paradas Balompié",
+    "nombre_oficial_completo": "Paradas Balompié",
+    "municipio": "Paradas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Morón y Marchena",
+    "presidente": "Obdulia Baturrillo Ochoa",
+    "estadio": {
+      "id": "estadio-municipal-joaquin-espinar-reyes",
+      "nombre": "Estadio Municipal Joaquín Espinar Reyes",
+      "foto": "",
+      "aforo": 1200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#5E4575",
+      "pantalon": "#FFFFFF",
+      "medias": "#5E4575"
+    },
+    "equipador": "Luanvi",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ad-carmona",
+    "club_key": "AD Carmona",
+    "nombre_oficial_completo": "Agrupación Deportiva Carmona",
+    "municipio": "Carmona",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Carmona",
+    "presidente": "Venancio Trasto Pizarro",
+    "estadio": {
+      "id": "instalaciones-deportivas-jose-dominguez-olias",
+      "nombre": "Instalaciones Deportivas José Domínguez Olías",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#017EC0",
+      "pantalon": "#017EC0",
+      "medias": "#017EC0"
+    },
+    "equipador": "Hummel",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "marchena-balompie",
+    "club_key": "Marchena Balompié",
+    "nombre_oficial_completo": "Marchena Balompié",
+    "municipio": "Marchena",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Morón y Marchena",
+    "presidente": "Engracia Chilindrina Quesada",
+    "estadio": {
+      "id": "complejo-polideportivo-municipal-marchena",
+      "nombre": "Complejo Polideportivo Municipal Marchena",
+      "foto": "",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#F60002",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-la-jara",
+    "club_key": "UD La Jara",
+    "nombre_oficial_completo": "Unión Deportiva La Jara",
+    "municipio": "Martín de la Jara",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Donato Cachimba Robles",
+    "estadio": {
+      "id": "estadio-municipal-los-almendrillos",
+      "nombre": "Estadio Municipal Los Almendrillos",
+      "foto": "",
+      "aforo": 600,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F3E218",
+      "camiseta_secundario": "#002DB2",
+      "pantalon": "#002DB2",
+      "medias": "#F3E218"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-marinaleda",
+    "club_key": "UD Marinaleda",
+    "nombre_oficial_completo": "Unión Deportiva Marinaleda",
+    "municipio": "Marinaleda",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Dominga Chuchería Salgado",
+    "estadio": {
+      "id": "estadio-jornalero",
+      "nombre": "Estadio Jornalero",
+      "foto": "",
+      "aforo": 1500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#15863F",
+      "camiseta_secundario": "#760103",
+      "pantalon": "#15863F",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "gilena-cf",
+    "club_key": "Gilena CF",
+    "nombre_oficial_completo": "Gilena Club de Fútbol",
+    "municipio": "Gilena",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Saturnino Tarambana Téllez",
+    "estadio": {
+      "id": "campo-de-futbol-pepe-luna",
+      "nombre": "Campo de Fútbol Pepe Luna",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#D10910",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Kelme",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "estepa-industrial-cd",
+    "club_key": "Estepa Industrial CD",
+    "nombre_oficial_completo": "Estepa Industrial Club Deportivo",
+    "municipio": "Estepa",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Purificación Mandanga Ugarte",
+    "estadio": {
+      "id": "era-verde-campo-municipal",
+      "nombre": "Era Verde Campo Municipal",
+      "foto": "",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#049536",
+      "pantalon": "#FFFFFF",
+      "medias": "#049536"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "la-roda-cf",
+    "club_key": "La Roda CF",
+    "nombre_oficial_completo": "La Roda Club de Fútbol",
+    "municipio": "La Roda de Andalucía",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Sur de Sevilla",
+    "presidente": "Epiménides Cachiporra Villalobos",
+    "estadio": {
+      "id": "campo-de-futbol-municipal-de-la-roda",
+      "nombre": "Campo de Fútbol Municipal de La Roda",
+      "foto": "",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#030068",
+      "pantalon": "#030068",
+      "medias": "#030068"
+    },
+    "equipador": "GNF",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
+    "id": "ud-consolacion",
+    "club_key": "UD Consolación",
+    "nombre_oficial_completo": "Unión Deportiva Consolación",
+    "municipio": "Dos Hermanas",
+    "barrio_distrito_pedania": "Consolación",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Gertrudis Perendengue Arévalo",
+    "estadio": {
+      "id": "campo-municipal-de-futbol-ud-consolacion",
+      "nombre": "Campo Municipal de Fútbol U.D. Consolación",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7ED00",
+      "camiseta_secundario": "#578B33",
+      "pantalon": "#FFFFFF",
+      "medias": "#F7ED00"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
   }
 ]
