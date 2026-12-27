@@ -56,6 +56,247 @@
     "texto": "Las sesiones especificas de porteria y estrategia ganan peso en la preparacion semanal."
   },
   {
+    "categoria": "SISTEMA",
     "texto": "Consulta la base de datos del menu para revisar fichas, colores y estadios de cada club."
+  },
+  {
+    "categoria": "CANTINA",
+    "texto": "El ambigú del municipal confirma que habra bocadillos de lomo y pipas desde dos horas antes del pitido inicial."
+  },
+  {
+    "categoria": "CURIOSIDAD",
+    "texto": "Un utilero asegura haber encontrado un balon de 1987 detras de la grada de preferencia. Todavia conserva aire."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "Se ruega no aparcar furgonetas de reparto frente a la puerta de vestuarios visitantes."
+  },
+  {
+    "categoria": "CLIMA",
+    "texto": "Posible alerta por viento de levante: los saques de puerta podrian acabar en la comarca vecina."
+  },
+  {
+    "categoria": "AFICION",
+    "texto": "El bombo de la pena local ha superado satisfactoriamente la revision tecnica de pretemporada."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Se ha visto a una gaviota sobrevolando el circulo central con intenciones claramente tacticas."
+  },
+  {
+    "categoria": "ECONOMIA",
+    "texto": "La directiva descarta construir una ciudad deportiva y aprueba pintar de nuevo el banquillo visitante."
+  },
+  {
+    "categoria": "TACTICA",
+    "texto": "Rumores en el vestuario: un mister planea jugar con un falso portero durante los ultimos cinco minutos."
+  },
+  {
+    "categoria": "COMARCA",
+    "texto": "Trafico fluido en los accesos al campo, salvo detras de un tractor que circula a 18 km/h."
+  },
+  {
+    "categoria": "MERCADO",
+    "texto": "Un delantero veterano se ofrece a varios equipos pidiendo solo ficha federativa y parking en la puerta."
+  },
+  {
+    "categoria": "ENFERMERIA",
+    "texto": "Baja inesperada: el lateral derecho se torcio un tobillo bajando del autobus antes del calentamiento."
+  },
+  {
+    "categoria": "ARBITRAJE",
+    "texto": "El linier solicita gafas de repuesto tras confundir un banderin de corner con un aficionado."
+  },
+  {
+    "categoria": "HISTORIA",
+    "texto": "Tal dia como hoy se disputo un partido con nueve tarjetas amarillas, cero goles y una siesta colectiva."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Alguien dejo el riego automatico puesto media hora mas de la cuenta. El centro del campo parece una piscina olimpica."
+  },
+  {
+    "categoria": "SISTEMA",
+    "texto": "Recuerda guardar tu partida con frecuencia: la electricidad en el pueblo a veces tiene personalidad propia."
+  },
+  {
+    "categoria": "CANTINA",
+    "texto": "Agotado el refresco de cola en el descanso. Solo queda gaseosa templada y optimismo."
+  },
+  {
+    "categoria": "AFICION",
+    "texto": "Un senor de la tercera fila lleva desde 1994 gritando '¡tira!' cada vez que alguien pasa del medio campo."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "El marcador electronico funciona bien, excepto el digito de los goles locales que siempre marca 0."
+  },
+  {
+    "categoria": "PRETEMPORADA",
+    "texto": "Suspendido un amistoso en el minuto 62 porque el unico balon con bote aceptable se fue al huerto de al lado."
+  },
+  {
+    "categoria": "TACTICA",
+    "texto": "Los expertos coinciden: el pelotazo arriba a ver que pasa sigue siendo una estrategia con amplio respaldo popular."
+  },
+  {
+    "categoria": "CLIMA",
+    "texto": "Tarde de sol de justicia en la provincia. Las gorras de visera plana suben un 40% en demanda."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Un gato negro se ha sentado en el banquillo local y se niega a ceder el asiento al segundo entrenador."
+  },
+  {
+    "categoria": "COMARCA",
+    "texto": "La megafonia del estadio anuncia que el propietario de un Seat Ibiza blanco debe moverlo urgentemente."
+  },
+  {
+    "categoria": "MERCADO",
+    "texto": "Acuerdo cerrado de palabra en la barra de un bar; falta por ver si el boligrafo escribe manana."
+  },
+  {
+    "categoria": "CANTERA",
+    "texto": "Un alevin ha marcado de chilena en el entrenamiento y ya tiene dos tios suyos pidiendo su representacion."
+  },
+  {
+    "categoria": "ARBITRAJE",
+    "texto": "El cuarto arbitro promete anadir exactamente el tiempo perdido, aunque nadie le cree."
+  },
+  {
+    "categoria": "ECONOMIA",
+    "texto": "El patrocinador principal ha pagado la primera cuota en efectivo y tres cajas de mantecados."
+  },
+  {
+    "categoria": "ENFERMERIA",
+    "texto": "El fisioterapeuta confia en que una bolsa de hielo y 'ya veras como manana no te duele' obren el milagro."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "Nuevo problema de iluminacion: la torre norte parpadea al ritmo de una discoteca de 1998."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Misterio en las duchas: el agua solo sale caliente cuando el equipo gana fuera de casa."
+  },
+  {
+    "categoria": "SISTEMA",
+    "texto": "Consejo tecnico: si el juego te va lento, prueba a no ejecutar tres navegadores y una tostadora a la vez."
+  },
+  {
+    "categoria": "COPA",
+    "texto": "Sorteo de copa en camino. Varios directivos ya estan sacando la calculadora para ver el aforo posible."
+  },
+  {
+    "categoria": "ENTRENAMIENTO",
+    "texto": "Los jugadores piden menos carrera continua y mas partidos de futvoley. La peticion ha sido denegada."
+  },
+  {
+    "categoria": "AFICION",
+    "texto": "Rifa del jamon en el descanso confirmada. Los boletos ya se venden a buen ritmo en la entrada principal."
+  },
+  {
+    "categoria": "COMARCA",
+    "texto": "El autobus del equipo visitante ha llegado con 20 minutos de adelanto por no pillar obra en la rotonda."
+  },
+  {
+    "categoria": "TACTICA",
+    "texto": "Un entrenador afirma haber disenado una jugada de estrategia en una servilleta de papel que revolucionara la categoria."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "El perro del conserje ha interceptado un pase filtrado mejor que medio centro del campo."
+  },
+  {
+    "categoria": "CLIMA",
+    "texto": "Lluvia fina prevista para el domingo. El futbol combinativo cede protagonismo al barrillo epico."
+  },
+  {
+    "categoria": "CANTINA",
+    "texto": "Los montaditos de pringa han sido declarados oficialmente patrimonio tactico del segundo tiempo."
+  },
+  {
+    "categoria": "ECONOMIA",
+    "texto": "La venta de bufandas sube ligeramente tras el empate heroico fuera de casa."
+  },
+  {
+    "categoria": "HISTORIA",
+    "texto": "Se cumplen 15 anos del gol fantasma que todavia se discute en la plaza del pueblo."
+  },
+  {
+    "categoria": "MERCADO",
+    "texto": "Un extremo rapido asegura correr los 100 metros en 11 segundos, pero solo cuesta abajo."
+  },
+  {
+    "categoria": "ARBITRAJE",
+    "texto": "El silbato oficial se ha quedado mudo en el calentamiento; solucionado con uno de reserva del ano 93."
+  },
+  {
+    "categoria": "SISTEMA",
+    "texto": "Motor de graficos 800x600 funcionando al 100%. Disfruta del tramado Bayer 4x4."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Un balon despejado con furia el sabado pasado sigue sin ser localizado por las autoridades locales."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "Se han repintado las lineas de cal. Ahora la banda derecha parece casi recta."
+  },
+  {
+    "categoria": "AFICION",
+    "texto": "El sector de los abuelos aprueba con nota la contratacion del nuevo portero."
+  },
+  {
+    "categoria": "ENTRENAMIENTO",
+    "texto": "El entrenador de porteros asegura que la clave esta en salir con autoridad y gritar '¡mia!' muy fuerte."
+  },
+  {
+    "categoria": "CANTERA",
+    "texto": "El filial gana su amistoso por 5-0 y la grada pide tres titulares para el domingo."
+  },
+  {
+    "categoria": "COMARCA",
+    "texto": "Gran expectacion en el municipio vecino: se espera la mayor entrada de los ultimos cuatro meses."
+  },
+  {
+    "categoria": "TACTICA",
+    "texto": "Confirmado: la presion alta funciona estupendamente hasta el minuto 22, cuando empieza a faltar el aire."
+  },
+  {
+    "categoria": "ENFERMERIA",
+    "texto": "El delantero centro guarda reposo preventivo por un empacho de churros antes de la sesion matinal."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Si ves esta noticia dos veces seguidas, significa que el algoritmo de aleatoriedad esta teniendo una siesta."
+  },
+  {
+    "categoria": "CLIMA",
+    "texto": "Cielo despejado y temperatura ideal. No hay excusas meteorologicas para fallar un pase a dos metros."
+  },
+  {
+    "categoria": "CANTINA",
+    "texto": "El presidente ha sido visto tomando un cafe con leche y mirando el reloj con gesto pensativo."
+  },
+  {
+    "categoria": "ECONOMIA",
+    "texto": "La junta directiva recuerda que las multas por llegar tarde al entreno financian la cena de navidad."
+  },
+  {
+    "categoria": "MERCADO",
+    "texto": "Se busca central contundente que vaya bien por arriba y no tenga miedo a los martes por la noche."
+  },
+  {
+    "categoria": "ESTADIOS",
+    "texto": "El banquillo local ha recibido una mano de barniz. Se recomienda no sentarse antes del viernes."
+  },
+  {
+    "categoria": "SISTEMA",
+    "texto": "SEVILLA HISPALIS IMPERIAL FUTBOL: gestion provincial, gloria eterna y sabor retro."
+  },
+  {
+    "categoria": "RANDOM",
+    "texto": "Un empleado del club jura que el escudo del centro del campo le guino un ojo al pasar la cortacesped."
   }
 ]

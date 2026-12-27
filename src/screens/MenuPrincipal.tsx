@@ -1,4 +1,10 @@
-import React, { useCallback, useEffect, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { BotonAero } from "../components/BotonAero";
 import { FondoMosaicoSevilla } from "../components/FondoMosaicoSevilla";
 import { ImagenRetro } from "../components/ImagenRetro";
@@ -67,6 +73,9 @@ const OPCIONES_MENU: {
   },
 ];
 
+const VELOCIDAD_TELETIPO_PX_SEG = 55;
+const DURACION_MINIMA_TELETIPO_SEG = 34;
+
 export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
   pausarFondo = false,
   opciones,
@@ -83,6 +92,22 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
     y: 0.5,
   });
   const [textoTeletipo, setTextoTeletipo] = useState<string>("");
+  const [duracionTeletipo, setDuracionTeletipo] = useState<number>(
+    DURACION_MINIMA_TELETIPO_SEG
+  );
+  const teletipoTextoRef = useRef<HTMLDivElement | null>(null);
+
+  useLayoutEffect(() => {
+    const anchoTexto = teletipoTextoRef.current?.getBoundingClientRect().width;
+    if (anchoTexto) {
+      setDuracionTeletipo(
+        Math.max(
+          DURACION_MINIMA_TELETIPO_SEG,
+          anchoTexto / VELOCIDAD_TELETIPO_PX_SEG
+        )
+      );
+    }
+  }, [textoTeletipo]);
 
   useEffect(() => {
     let cancelado = false;
@@ -348,18 +373,27 @@ export const MenuPrincipal: React.FC<MenuPrincipalProps> = ({
       </div>
 
       {/* Teletipo de prensa deportiva alineado con el copyright */}
-      <div className="teletipo-barra" aria-hidden="true">
-        <div className="teletipo-etiqueta">PRENSA DEPORTIVA</div>
-        <div className="teletipo-pista">
+      <div className="teletipo-barra">
+        <div className="teletipo-etiqueta" aria-hidden="true">
+          PRENSA DEPORTIVA
+        </div>
+        <div className="teletipo-pista" aria-hidden="true">
           <div
+            ref={teletipoTextoRef}
             className="teletipo-texto"
             style={{
+              animationDuration: `${duracionTeletipo}s`,
               animationPlayState: pausarFondo ? "paused" : "running",
             }}
           >
             {textoTeletipo}
           </div>
         </div>
+        {!vistaModal && (
+          <footer className="teletipo-copyright" aria-label="Derechos de autor">
+            SHIF © 2026
+          </footer>
+        )}
       </div>
 
       {/* Modales: Cargar Partida, Opciones y Salir */}

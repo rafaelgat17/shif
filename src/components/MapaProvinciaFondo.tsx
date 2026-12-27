@@ -53,6 +53,35 @@ export const MapaProvinciaFondo: React.FC = () => {
       style={estiloEscena}
       aria-hidden="true"
     >
+      <svg
+        className="mapa-provincia-anillo"
+        viewBox="0 0 600 600"
+        style={{ width: `${cfg.anchoPx * 0.92}px` }}
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient
+            id="mapa-anillo-dorado"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="100%"
+          >
+            <stop offset="0%" stopColor={cfg.colorOroClaro} />
+            <stop offset="52%" stopColor={cfg.colorOroBase} />
+            <stop offset="100%" stopColor={cfg.colorOroSombra} />
+          </linearGradient>
+        </defs>
+        <ellipse
+          cx="300"
+          cy="300"
+          rx="288"
+          ry="288"
+          fill="none"
+          stroke="url(#mapa-anillo-dorado)"
+          strokeWidth="6"
+        />
+      </svg>
       <div className="mapa-provincia-volumen" style={estiloVolumen}>
         {capas.map((capa) => (
           <div

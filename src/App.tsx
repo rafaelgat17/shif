@@ -29,7 +29,6 @@ export function App() {
   const [mostrarBBDDDesdeManager, setMostrarBBDDDesdeManager] =
     useState<boolean>(false);
   const [saltarIntro, setSaltarIntro] = useState<boolean>(false);
-  const [menuListo, setMenuListo] = useState<boolean>(false);
 
   useEffect(() => {
     if (!import.meta.env.DEV) return;
@@ -71,15 +70,11 @@ export function App() {
     return <GaleriaComponentes />;
   }
 
-  const mostrarCopyright =
-    mostrarBBDDDesdeManager || partidaActiva !== null || menuListo;
-
   return (
     <Pantalla43
       crtActivo={opciones.crtActivo}
       paletaWin98Activa={opciones.paletaWin98Activa}
       nivelTramado={opciones.nivelTramado}
-      mostrarCopyright={mostrarCopyright}
     >
       {mostrarBBDDDesdeManager ? (
         <BaseDatosClubes onVolver={() => setMostrarBBDDDesdeManager(false)} />
@@ -99,7 +94,6 @@ export function App() {
           opciones={opciones}
           onActualizarOpciones={actualizarOpciones}
           onIniciarPartida={(partida) => setPartidaActiva(partida)}
-          onCambioEstadoMenuListo={setMenuListo}
           saltarIntroDirecto={saltarIntro}
         />
       )}

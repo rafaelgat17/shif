@@ -17,7 +17,6 @@ interface CargaIntroProps {
   opciones: OpcionesSistema;
   onActualizarOpciones: (nuevas: OpcionesSistema) => void;
   onIniciarPartida: (partida: PartidaGuardada) => void;
-  onCambioEstadoMenuListo?: (listo: boolean) => void;
   saltarIntroDirecto?: boolean;
 }
 
@@ -25,7 +24,6 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
   opciones,
   onActualizarOpciones,
   onIniciarPartida,
-  onCambioEstadoMenuListo,
   saltarIntroDirecto = false,
 }) => {
   const [fase, setFase] = useState<FaseIntro>(
@@ -36,10 +34,6 @@ export const CargaIntro: React.FC<CargaIntroProps> = ({
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const rafRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    onCambioEstadoMenuListo?.(fase === "titulo_fijo");
-  }, [fase, onCambioEstadoMenuListo]);
 
   // 1. Subida errática de la barra de carga inicial
   useEffect(() => {

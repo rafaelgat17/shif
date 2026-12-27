@@ -14,7 +14,6 @@ interface Pantalla43Props {
   crtActivo?: boolean;
   paletaWin98Activa?: boolean;
   nivelTramado?: NivelTramado;
-  mostrarCopyright?: boolean;
 }
 
 const ANCHO_BASE = 800;
@@ -26,7 +25,6 @@ export const Pantalla43: React.FC<Pantalla43Props> = ({
   crtActivo = true,
   paletaWin98Activa = true,
   nivelTramado = "suave",
-  mostrarCopyright = true,
 }) => {
   const [escala, setEscala] = useState<number>(1);
 
@@ -86,16 +84,6 @@ export const Pantalla43: React.FC<Pantalla43Props> = ({
           <div className="capa-contenido" style={estiloContrasteCrt}>
             {children}
           </div>
-
-          {/* Marca de copyright en la esquina inferior derecha */}
-          {mostrarCopyright && (
-            <footer
-              className="marca-copyright-esquina"
-              aria-label="Derechos de autor"
-            >
-              SHIF © 2026
-            </footer>
-          )}
 
           {/* Tramado ordenado Bayer 4x4 fino en mezcla previa a la cuantización */}
           {opacidadTramado > 0 && (
