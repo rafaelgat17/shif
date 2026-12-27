@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 7 (mapa dorado 3D de la provincia de Sevilla en la pantalla de carga).
+**Última actualización:** Fase 8B (generador de jugadores v2, listas base de nombres/apellidos y script de verificación por estrellas).
 
 ## Fases completadas (0 a 3.5)
 
@@ -27,6 +27,14 @@
 - Se creó `src/components/MapaProvinciaFondo.tsx` usando `src/assets/mapas/Sevilla_-_Mapa_municipal.svg.webp` como máscara CSS en 14 capas extruidas en 3D con animación GPU (`transform: rotateX/rotateY`), respetando `prefers-reduced-motion`.
 - Se integró detrás de la ventana de carga en `src/screens/CargaIntro.tsx` (`z-index: 0` frente a `z-index: 2`), con opacidad baja y desenfoque sutil para no tapar el contenido ni restar fluidez.
 - Se añadió la atribución del mapa en `README.md` (Emilio Gómez Fernández, Wikimedia Commons, CC BY-SA 3.0 / GFDL).
+- **Fase 8A:** Se añadieron las constantes `validacionClubes` en `src/data/balance.json` y se creó `src/data/divisiones.json` (12 divisiones pares de 20 equipos, semilla `2026` y `asignaciones_manuales`).
+- Se implementó `src/engine/clubesV2.ts` con validador de esquema v2 sin excepciones (campos ausentes, tipos, ids duplicados o con tildes, estrellas, hex, estado y campos retirados), validador de divisiones (avisa descuadres de plazas) y asignación por estrellas con desempate por semilla y asignaciones manuales.
+- Se generaron 242 clubes ficticios en `data/test/clubes_ficticios_242.json` y el script `scripts/verificarClubesV2.ts` para probar ambos conjuntos e imprimir el informe en consola.
+- `src/data/clubes.json` NO se modificó; el informe detectó 74 válidos y 2 errores (`JD Valencina` con `"Historico"` sin tilde y `Brenes Balompié` con id `"brenes-balompié"` con tilde).
+- **Fase 8B:** Se añadieron las constantes `jugadores` en `src/data/balance.json` (composición 3/8/8/5, edades 17-36, contrato 1-4 años, media objetivo `20 + 13 * estrellas`, dispersión ±6, oscilación ±8, perfiles por posición, pesos de media, fórmula de sueldo y tramos de valor de mercado).
+- Se crearon `src/data/nombres.json` y `src/data/apellidos.json` (listas genéricas editables para pruebas, sin jugadores reales).
+- Se implementó `src/engine/jugadoresV2.ts` determinista con semilla, compatible con plantillas propias parciales (Adenda 3.3), conservando intacto el generador legado `src/engine/generadorPlantillas.ts`.
+- Se creó `scripts/verificarJugadoresV2.ts` (2.400 jugadores ficticios en 10 niveles de estrellas): desviación de la media real entre +0,4 y +1,1 respecto al objetivo, determinismo y variación por semilla OK, y plantilla propia parcial OK.
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -44,8 +52,8 @@
 | 3 | 5 | Filtros globales: paleta, tramado y CRT | Completada |
 | 4 | 6 | Opciones funcionales y audio breakbeat | Completada |
 | 5 | 7 | Pantalla de carga con mapa dorado | Completada |
-| 6 | 8A | Datos de clubes y divisiones | Pendiente |
-| 7 | 8B | Generador de jugadores | Pendiente |
+| 6 | 8A | Datos de clubes y divisiones | Completada |
+| 7 | 8B | Generador de jugadores | Completada |
 | 8 | 9 | Base de datos: divisiones y fichas | Pendiente |
 | 9 | 10 | Extras de la base de datos | Pendiente |
 | 10 | 11 | Guardado y Cargar partida | Pendiente |

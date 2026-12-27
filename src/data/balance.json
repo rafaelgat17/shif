@@ -70,9 +70,9 @@
     }
   },
   "mapaCarga": {
-    "numCapas": 14,
+    "numCapas": 20,
     "profundidadPx": 20,
-    "duracionGiroSeg": 48,
+    "duracionGiroSeg": 24,
     "inclinacionXDeg": 18,
     "perspectivaPx": 950,
     "opacidad": 0.24,
@@ -83,5 +83,140 @@
     "colorOroBase": "#d8a848",
     "colorOroSombra": "#8e691e",
     "colorOroCanto": "#6d4f14"
+  },
+  "validacionClubes": {
+    "estrellasMin": 0.5,
+    "estrellasMax": 5,
+    "estrellasPaso": 0.5,
+    "estadosValidos": ["Activo", "Histórico"],
+    "camposRetiradosClub": [
+      "nombre_corto",
+      "ano_fundacion",
+      "ano_desaparicion",
+      "colores_equipacion"
+    ],
+    "camposRetiradosEstadio": [
+      "direccion",
+      "coordenadas"
+    ]
+  },
+  "jugadores": {
+    "semillaDefecto": 2026,
+    "anoBaseReferencia": 2026,
+    "plantilla": {
+      "POR": 3,
+      "DEF": 8,
+      "MED": 8,
+      "DEL": 5
+    },
+    "edadMin": 17,
+    "edadMax": 36,
+    "contratoAniosMin": 1,
+    "contratoAniosMax": 4,
+    "atributos": {
+      "min": 1,
+      "max": 100
+    },
+    "mediaObjetivo": {
+      "base": 20,
+      "factorEstrellas": 13
+    },
+    "dispersionJugador": 6,
+    "oscilacionAtributo": 8,
+    "perfilesPosicion": {
+      "DEF": {
+        "velocidad": 0,
+        "resistencia": 4,
+        "agresividad": 5,
+        "regate": -6,
+        "pase": -3,
+        "tiro": -8,
+        "entrada": 8
+      },
+      "MED": {
+        "velocidad": -2,
+        "resistencia": 5,
+        "agresividad": -8,
+        "regate": 4,
+        "pase": 8,
+        "tiro": -2,
+        "entrada": -5
+      },
+      "DEL": {
+        "velocidad": 6,
+        "resistencia": -4,
+        "agresividad": -7,
+        "regate": 5,
+        "pase": -1,
+        "tiro": 9,
+        "entrada": -8
+      }
+    },
+    "portero": {
+      "bonoPorteria": 10,
+      "penalizacionResto": -15
+    },
+    "pesosMedia": {
+      "POR": {
+        "velocidad": 0.05,
+        "resistencia": 0.06,
+        "agresividad": 0.05,
+        "regate": 0.04,
+        "pase": 0.09,
+        "tiro": 0.04,
+        "entrada": 0.07,
+        "porteria": 0.6
+      },
+      "DEF": {
+        "velocidad": 0.14,
+        "resistencia": 0.16,
+        "agresividad": 0.12,
+        "regate": 0.12,
+        "pase": 0.14,
+        "tiro": 0.1,
+        "entrada": 0.22,
+        "porteria": 0
+      },
+      "MED": {
+        "velocidad": 0.14,
+        "resistencia": 0.18,
+        "agresividad": 0.1,
+        "regate": 0.16,
+        "pase": 0.2,
+        "tiro": 0.12,
+        "entrada": 0.1,
+        "porteria": 0
+      },
+      "DEL": {
+        "velocidad": 0.18,
+        "resistencia": 0.12,
+        "agresividad": 0.1,
+        "regate": 0.16,
+        "pase": 0.14,
+        "tiro": 0.2,
+        "entrada": 0.1,
+        "porteria": 0
+      }
+    },
+    "sueldo": {
+      "base": 2000,
+      "exponenteFactor": 0.126,
+      "mediaBase": 27,
+      "redondeo": 100
+    },
+    "valorMercado": {
+      "multiplicadorSueldo": 5,
+      "factoresEdad": [
+        { "hasta": 21, "factor": 1.5 },
+        { "hasta": 27, "factor": 1.0 },
+        { "hasta": 31, "factor": 0.7 },
+        { "hasta": 99, "factor": 0.3 }
+      ]
+    },
+    "variablesDinamicasIniciales": {
+      "energia": 100,
+      "estadoForma": 75,
+      "moral": 70
+    }
   }
 }

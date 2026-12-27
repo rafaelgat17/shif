@@ -1,0 +1,18 @@
+{
+  "semilla_asignacion": 2026,
+  "divisiones": [
+    { "nivel": 1, "nombre": "División 1", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 2, "nombre": "División 2", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 3, "nombre": "División 3", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 4, "nombre": "División 4", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 5, "nombre": "División 5", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 6, "nombre": "División 6", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 7, "nombre": "División 7", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 8, "nombre": "División 8", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 9, "nombre": "División 9", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 10, "nombre": "División 10", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 11, "nombre": "División 11", "equipos": 20, "logo": null, "trofeo": null },
+    { "nivel": 12, "nombre": "División 12", "equipos": 20, "logo": null, "trofeo": null }
+  ],
+  "asignaciones_manuales": {}
+}

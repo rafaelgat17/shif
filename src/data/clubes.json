@@ -1371,7 +1371,7 @@
       "medias": "#0B16BF"
     },
     "equipador": "Joma",
-    "estado": "Historico",
+    "estado": "Histórico",
     "estrellas": 1.5,
     "escudo": "",
     "curiosidades": []
@@ -1836,7 +1836,7 @@
     "curiosidades": []
   },
     {
-    "id": "brenes-balompié",
+    "id": "brenes-balompie",
     "club_key": "Brenes Balompié",
     "nombre_oficial_completo": "Brenes Balompié",
     "municipio": "Brenes",
