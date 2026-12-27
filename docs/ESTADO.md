@@ -2,7 +2,7 @@
 
 **Documento rector:** `docs/ADENDA_v2.md` (prevalece sobre `docs/ESPECIFICACIONES.md`).
 **Stack:** React + Vite + TypeScript.
-**Última actualización:** Fase 8B (generador de jugadores v2, listas base de nombres/apellidos y script de verificación por estrellas).
+**Última actualización:** Fase 9 (pantalla Base de datos por divisiones, fichas de club y jugador, filtros y navegación por teclado).
 
 ## Fases completadas (0 a 3.5)
 
@@ -35,6 +35,10 @@
 - Se crearon `src/data/nombres.json` y `src/data/apellidos.json` (listas genéricas editables para pruebas, sin jugadores reales).
 - Se implementó `src/engine/jugadoresV2.ts` determinista con semilla, compatible con plantillas propias parciales (Adenda 3.3), conservando intacto el generador legado `src/engine/generadorPlantillas.ts`.
 - Se creó `scripts/verificarJugadoresV2.ts` (2.400 jugadores ficticios en 10 niveles de estrellas): desviación de la media real entre +0,4 y +1,1 respecto al objetivo, determinismo y variación por semilla OK, y plantilla propia parcial OK.
+- **Fase 9:** Se rehizo `src/screens/BaseDatosClubes.tsx` con `src/styles/base-datos.css` sobre el esquema v2 (`clubesV2.ts`, `divisiones.json` y `jugadoresV2.ts`), agrupando clubes por división y conservando `MarcoEstadioRetro` para `PanelManager.tsx`.
+- Se añadió `src/components/EquipacionSVG.tsx` (camiseta, pantalón y medias en SVG a partir de los 4 colores hex) y marcadores de posición SVG acordes a la estética cuando faltan escudo, foto de estadio o foto de jugador.
+- Se integraron `MiniColores`, `Estrellas` en SVG, nombre en dorado e `InsigniaHistorico` (`HISTÓRICO`) para clubes históricos, filtros por búsqueda, división, comarca, estado y estrellas mínimas, y pestañas Ficha / Plantilla.
+- Se implementó la ficha de jugador con las 8 `BarraAtributo` apiladas (paleta arcoíris), media ponderada, barras de moral, forma y energía, y navegación completa con ratón y teclado (flechas, Enter, Tab, Inicio/Fin y Esc).
 
 ## Conflictos detectados con ADENDA_v2.md (pendientes de fases posteriores)
 
@@ -54,7 +58,7 @@
 | 5 | 7 | Pantalla de carga con mapa dorado | Completada |
 | 6 | 8A | Datos de clubes y divisiones | Completada |
 | 7 | 8B | Generador de jugadores | Completada |
-| 8 | 9 | Base de datos: divisiones y fichas | Pendiente |
+| 8 | 9 | Base de datos: divisiones y fichas | Completada |
 | 9 | 10 | Extras de la base de datos | Pendiente |
 | 10 | 11 | Guardado y Cargar partida | Pendiente |
 | 11 | 12 | Liga Manager: inicio, roles y calendario | Pendiente |
