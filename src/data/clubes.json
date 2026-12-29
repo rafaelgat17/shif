@@ -1917,6 +1917,33 @@
     "curiosidades": []
   },
     {
+    "id": "ud-tocina-los-rosales",
+    "club_key": "UD Tocina Los Rosales",
+    "nombre_oficial_completo": "Unión Deportiva Tocina Los Rosales",
+    "municipio": "Tocina",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Presentación Chufleta Hita",
+    "estadio": {
+      "id": "campo-municipal-de-tocina",
+      "nombre": "Campo Municipal de Tocina",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#F2071C",
+      "pantalon": "#F2071C",
+      "medias": "#F2071C"
+    },
+    "equipador": "Puma",
+    "estado": "Histórico",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+    {
     "id": "cd-priorato-juventud",
     "club_key": "CD Priorato Juventud",
     "nombre_oficial_completo": "Club Deportivo Priorato Juventud de Fútbol",
@@ -2831,6 +2858,546 @@
     "equipador": "Kappa",
     "estado": "Activo",
     "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ud-solea",
+    "club_key": "UD Soleá",
+    "nombre_oficial_completo": "Unión Deportiva Soleá",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "San Pablo",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Estanislao Chiquilicuatre Ayllón",
+    "estadio": {
+      "id": "campo-de-futbol-tesalonica",
+      "nombre": "Campo de Fútbol Tesalónica",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#018F67",
+      "camiseta_secundario": "#018F67",
+      "pantalon": "#F5153A",
+      "medias": "#018F67"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "guillena-cf",
+    "club_key": "Guillena CF",
+    "nombre_oficial_completo": "Guillena Club de Fútbol",
+    "municipio": "Guillena",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Gregoria Pamplinera Baeza",
+    "estadio": {
+      "id": "campo-de-futbol-la-vega",
+      "nombre": "Campo de Fútbol La Vega",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0047AA",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#0047AA",
+      "medias": "#0047AA"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-santiponce",
+    "club_key": "CD Santiponce",
+    "nombre_oficial_completo": "Club Deportivo Santiponce",
+    "municipio": "Santiponce",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Honesto Berenjenal Cabello",
+    "estadio": {
+      "id": "estadio-municipal-munoz-romero",
+      "nombre": "Estadio Municipal Muñoz Romero",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0100D7",
+      "pantalon": "#0100D7",
+      "medias": "#0100D7"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "jd-bormujos",
+    "club_key": "JD Bormujos",
+    "nombre_oficial_completo": "Juventud Deportiva Bormujos",
+    "municipio": "Bormujos",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Resurrección Morcillón Deza",
+    "estadio": {
+      "id": "estadio-jose-acevedo-pepito",
+      "nombre": "Estadio Municipal José Acevedo",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Mercury",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-san-jeronimo",
+    "club_key": "CD San Jerónimo",
+    "nombre_oficial_completo": "Club Deportivo San Jerónimo",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "San Jerónimo",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Cesario Tiquismiquis Escribano",
+    "estadio": {
+      "id": "centro-deportivo-san-jeronimo",
+      "nombre": "Centro Deportivo San Jerónimo",
+      "foto": "",
+      "aforo": 450,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#030682",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-aznalcollar",
+    "club_key": "CD Aznalcóllar",
+    "nombre_oficial_completo": "Club Deportivo Aznalcóllar",
+    "municipio": "Aznalcóllar",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Amparo Gazapera Fuster",
+    "estadio": {
+      "id": "campo-municipal-alfredo-librero",
+      "nombre": "Campo Municipal Alfredo Librero",
+      "foto": "",
+      "aforo": 600,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#01008A",
+      "pantalon": "#01008A",
+      "medias": "#01008A"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-gerena",
+    "club_key": "CD Gerena",
+    "nombre_oficial_completo": "Club Deportivo Gerena",
+    "municipio": "Gerena",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Procopio Zancajo Girón",
+    "estadio": {
+      "id": "estadio-municipal-jose-juan-romero-gil",
+      "nombre": "Estadio Municipal José Juan Romero Gil",
+      "foto": "",
+      "aforo": 3000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#F70103",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Adidas",
+    "estado": "Histórico",
+    "estrellas": 2.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-torre-reina",
+    "club_key": "CD Torre Reina",
+    "nombre_oficial_completo": "Club Deportivo Torre Reina",
+    "municipio": "Gerena",
+    "barrio_distrito_pedania": "Torre de la Reina",
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Teófilo Pelagatos Infante",
+    "estadio": {
+      "id": "campo-de-futbol-torre-de-la-reina",
+      "nombre": "Campo de Fútbol Torre de la Reina",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#F6F262",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-portaceli",
+    "club_key": "CD Portaceli",
+    "nombre_oficial_completo": "Club Deportivo Portaceli",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Nervión",
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Benedicta Zarandaja Jordán",
+    "estadio": {
+      "id": "estadio-portaceli-colegio",
+      "nombre": "Estadio Portaceli Colegio",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#316DD1",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "castilblanco-cf",
+    "club_key": "Castilblanco CF",
+    "nombre_oficial_completo": "Castilblanco Fútbol Club",
+    "municipio": "Castilblanco de los Arroyos",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Agapito Majadero Labrada",
+    "estadio": {
+      "id": "estadio-municipal-jose-reyes-garcia-canterla",
+      "nombre": "Estadio Municipal de Deportes José Reyes García Canterla",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#E2C10A",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "aa-aa-colspe",
+    "club_key": "AA.AA. Colspe",
+    "nombre_oficial_completo": "Asociación Antiguos Alumnos Colspe",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Los Remedios",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Natividad Cuchufleta Maza",
+    "estadio": {
+      "id": "instalaciones-deportivas-colspe",
+      "nombre": "Instalaciones Deportivas Colspe",
+      "foto": "",
+      "aforo": 200,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#000000",
+      "camiseta_secundario": "#F7D505",
+      "pantalon": "#000000",
+      "medias": "#F7D505"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "el-ronquillo-cf",
+    "club_key": "El Ronquillo CF",
+    "nombre_oficial_completo": "El Ronquillo Club de Fútbol",
+    "municipio": "El Ronquillo",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Rufino Estrafalario Noguera",
+    "estadio": {
+      "id": "estadio-de-futbol-municipal-los-encinares",
+      "nombre": "Estadio de Fútbol Municipal Los Encinares",
+      "foto": "",
+      "aforo": 600,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#D3241B",
+      "camiseta_secundario": "#D3241B",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "mures-cf",
+    "club_key": "Mures CF",
+    "nombre_oficial_completo": "Mures Club de Fútbol",
+    "municipio": "Villamanrique de la Condesa",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Purísima Batiburrillo Olmedo",
+    "estadio": {
+      "id": "estadio-jose-gonzalez-alvarez",
+      "nombre": "Estadio José González Álvarez",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#430003",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#430003",
+      "medias": "#430003"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-almensilla",
+    "club_key": "CD Almensilla",
+    "nombre_oficial_completo": "Club Deportivo Almensilla",
+    "municipio": "Almensilla",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Belarmino Cachivache Pastrana",
+    "estadio": {
+      "id": "el-prado-municipal-almensilla",
+      "nombre": "El Prado Municipal Almensilla",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#0047AA",
+      "camiseta_secundario": "#F71616",
+      "pantalon": "#0047AA",
+      "medias": "#0047AA"
+    },
+    "equipador": "Puma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-albaida",
+    "club_key": "CD Albaida",
+    "nombre_oficial_completo": "Club Deportivo Albaida",
+    "municipio": "Albaida del Aljarafe",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Belarmino Cachivache Pastrana",
+    "estadio": {
+      "id": "estadio-municipal-san-sebastian-de-albaida",
+      "nombre": "Estadio Municipal San Sebastián de Albaida",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F40102",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#F40102",
+      "medias": "#F40102"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-salteras",
+    "club_key": "CD Salteras",
+    "nombre_oficial_completo": "Club Deportivo Salteras",
+    "municipio": "Salteras",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Coronación Cháchara Quintero",
+    "estadio": {
+      "id": "polideportivo-jesus-maria-rodriguez-amuedo",
+      "nombre": "Polideportivo Jesús María Rodríguez Amuedo",
+      "foto": "",
+      "aforo": 800,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0787D6",
+      "pantalon": "#0787D6",
+      "medias": "#0787D6"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-san-martin",
+    "club_key": "CD San Martín",
+    "nombre_oficial_completo": "Club Deportivo San Martín",
+    "municipio": "Bollullos de la Mitación",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Donaciano Patatús Rosales",
+    "estadio": {
+      "id": "estadio-municipal-san-martin",
+      "nombre": "Estadio Municipal San Martín",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#C91719",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "ud-mairena-del-aljarafe",
+    "club_key": "UD Mairena del Aljarafe",
+    "nombre_oficial_completo": "Unión Deportiva Mairena del Aljarafe",
+    "municipio": "Mairena del Aljarafe",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Encarnación Mondongo Sarabia",
+    "estadio": {
+      "id": "estadio-francisco-castilla-romero",
+      "nombre": "Estadio Francisco Castilla Romero",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0F6CB6",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "jd-gines",
+    "club_key": "JD Gines",
+    "nombre_oficial_completo": "Juventud Deportiva Gines",
+    "municipio": "Gines",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Fortunato Tarambana Torralba",
+    "estadio": {
+      "id": "campo-municipal-de-gines",
+      "nombre": "Campo Municipal de Gines",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F5E100",
+      "camiseta_secundario": "#F5E100",
+      "pantalon": "#012069",
+      "medias": "#012069"
+    },
+    "equipador": "Macron",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "huevar-cf",
+    "club_key": "Huévar CF",
+    "nombre_oficial_completo": "Huévar Club de Fútbol",
+    "municipio": "Huévar del Aljarafe",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Milagros Zascandil Unzueta",
+    "estadio": {
+      "id": "campo-municipal-alejandro-pozo-pozo",
+      "nombre": "Campo Municipal Alejandro Pozo Pozo",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#034393",
+      "pantalon": "#FFFFFF",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
     "escudo": "",
     "curiosidades": []
   }
