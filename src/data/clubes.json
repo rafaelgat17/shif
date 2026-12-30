@@ -949,7 +949,7 @@
     "club_key": "La Liara Balompié",
     "nombre_oficial_completo": "La Liara Balompié",
     "municipio": "Los Palacios y Villafranca",
-    "barrio_distrito_pedania": null,
+    "barrio_distrito_pedania": "La Liara",
     "comarca": "Bajo Guadalquivir",
     "presidente": "Serapia Galimatías Delgadillo",
     "estadio": {
@@ -3396,6 +3396,141 @@
       "medias": "#FFFFFF"
     },
     "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-cantarrana",
+    "club_key": "CD Cantarrana",
+    "nombre_oficial_completo": "Club Deportivo Cantarrana",
+    "municipio": "La Puebla del Río",
+    "barrio_distrito_pedania": "Las Marismas",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Hilario Barullo Agudo",
+    "estadio": {
+      "id": "cantarrana-campo-municipal",
+      "nombre": "Cantarrana Campo Municipal",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#010E73",
+      "camiseta_secundario": "#C20929",
+      "pantalon": "#010E73",
+      "medias": "#010E73"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "atletico-libertad",
+    "club_key": "Atlético Libertad",
+    "nombre_oficial_completo": "Club Atlético Libertad",
+    "municipio": "Mairena del Aljarafe",
+    "barrio_distrito_pedania": "Lepanto",
+    "comarca": "Aljarafe",
+    "presidente": "Eufrasia Birria Boadilla",
+    "estadio": {
+      "id": "campo-municipal-antonio-rojas",
+      "nombre": "Campo Municipal Antonio Rojas",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#E51712",
+      "pantalon": "#E51712",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Mercury",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "umbrete-cf",
+    "club_key": "Umbrete CF",
+    "nombre_oficial_completo": "Umbrete Club de Fútbol",
+    "municipio": "Umbrete",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Pantaleón Bribón Cabañas",
+    "estadio": {
+      "id": "estadio-manuel-ruiz-vargas",
+      "nombre": "Estadio Manuel Ruiz Vargas",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFE02",
+      "camiseta_secundario": "#020104",
+      "pantalon": "#FFFE02",
+      "medias": "#020104"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "rcd-nueva-sevilla",
+    "club_key": "RCD Nueva Sevilla",
+    "nombre_oficial_completo": "Recreativo Club Deportivo Nueva Sevilla",
+    "municipio": "Castilleja de la Cuesta",
+    "barrio_distrito_pedania": "Nueva Sevilla",
+    "comarca": "Aljarafe",
+    "presidente": "Serafina Candil Daza",
+    "estadio": {
+      "id": "estadio-joaquin-rodriguez",
+      "nombre": "Estadio Joaquín Rodríguez",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7F203",
+      "camiseta_secundario": "#222D7C",
+      "pantalon": "#222D7C",
+      "medias": "#222D7C"
+    },
+    "equipador": "Strio",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "carrion-balompie",
+    "club_key": "Carrión Balompié",
+    "nombre_oficial_completo": "Carrión Balompié",
+    "municipio": "Carrión de los Céspedes",
+    "barrio_distrito_pedania": null,
+    "comarca": "Aljarafe",
+    "presidente": "Wifredo Chiripa Estévez",
+    "estadio": {
+      "id": "estadio-manuel-galeano",
+      "nombre": "Estadio Manuel Galeano",
+      "foto": "",
+      "aforo": 500,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#BF2E2E",
+      "camiseta_secundario": "#BF2E2E",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Cejudo",
     "estado": "Activo",
     "estrellas": 0.5,
     "escudo": "",
