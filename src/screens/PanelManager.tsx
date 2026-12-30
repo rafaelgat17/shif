@@ -1853,7 +1853,6 @@ export const PanelManager: React.FC<PanelManagerProps> = ({
 
               <EquipacionClub
                 clubKey={clubJugador.datos.club_key}
-                slug={clubJugador.slug}
                 coloresHex={clubJugador.datos.colores_hex}
                 coloresTexto={clubJugador.datos.colores_equipacion}
                 equipador={clubJugador.datos.equipador}

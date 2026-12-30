@@ -956,8 +956,10 @@ export const BaseDatosClubes: React.FC<BaseDatosClubesProps> = ({
                         {esHistorico && <InsigniaHistorico texto="HISTÓRICO" />}
                       </div>
 
-                      <div className="bbdd-club-subtitulo">
-                        <span>{clubActual.nombre_oficial_completo}</span>
+                      <div className="bbdd-club-subtitulo bbdd-club-nombre-completo">
+                        <span title={clubActual.nombre_oficial_completo}>
+                          {clubActual.nombre_oficial_completo}
+                        </span>
                       </div>
 
                       <div className="bbdd-club-subtitulo">
@@ -1029,6 +1031,7 @@ export const BaseDatosClubes: React.FC<BaseDatosClubesProps> = ({
                           <EquipacionSVG
                             coloresHex={clubActual.colores_hex}
                             nombreClub={clubActual.club_key}
+                            identificadorClub={clubActual.club_key}
                             equipador={clubActual.equipador}
                             ancho={122}
                             alto={142}
@@ -1036,38 +1039,49 @@ export const BaseDatosClubes: React.FC<BaseDatosClubesProps> = ({
 
                           <div className="bbdd-ficha-col-der">
                             <Panel variante="hundido" className="bbdd-datos-grid">
-                              <div>
+                              <div title={clubActual.municipio}>
                                 <span className="bbdd-dato-etiqueta">
                                   Municipio:{" "}
                                 </span>
                                 {clubActual.municipio}
                               </div>
-                              <div>
+                              <div
+                                title={
+                                  clubActual.barrio_distrito_pedania ??
+                                  "Núcleo principal"
+                                }
+                              >
                                 <span className="bbdd-dato-etiqueta">
                                   Barrio:{" "}
                                 </span>
                                 {clubActual.barrio_distrito_pedania ??
                                   "Núcleo principal"}
                               </div>
-                              <div className="bbdd-dato-ancho">
+                              <div
+                                className="bbdd-dato-ancho"
+                                title={clubActual.comarca}
+                              >
                                 <span className="bbdd-dato-etiqueta">
                                   Comarca:{" "}
                                 </span>
                                 {clubActual.comarca}
                               </div>
-                              <div className="bbdd-dato-ancho">
+                              <div
+                                className="bbdd-dato-ancho"
+                                title={clubActual.presidente}
+                              >
                                 <span className="bbdd-dato-etiqueta">
                                   Presidente:{" "}
                                 </span>
                                 {clubActual.presidente}
                               </div>
-                              <div>
+                              <div title={clubActual.equipador}>
                                 <span className="bbdd-dato-etiqueta">
                                   Equipador:{" "}
                                 </span>
                                 {clubActual.equipador}
                               </div>
-                              <div>
+                              <div title={clubActual.estado}>
                                 <span className="bbdd-dato-etiqueta">
                                   Estado:{" "}
                                 </span>
@@ -1103,13 +1117,21 @@ export const BaseDatosClubes: React.FC<BaseDatosClubesProps> = ({
                               </div>
 
                               <div className="bbdd-estadio-meta">
-                                <span>
+                                <span
+                                  className="bbdd-estadio-nombre"
+                                  title={clubActual.estadio.nombre}
+                                >
                                   <span className="bbdd-dato-etiqueta">
                                     Estadio:{" "}
                                   </span>
                                   {clubActual.estadio.nombre}
                                 </span>
-                                <span>
+                                <span
+                                  className="bbdd-estadio-aforo"
+                                  title={clubActual.estadio.aforo.toLocaleString(
+                                    "es-ES",
+                                  )}
+                                >
                                   <span className="bbdd-dato-etiqueta">
                                     Aforo:{" "}
                                   </span>

@@ -323,7 +323,6 @@ export const SeleccionClub: React.FC<SeleccionClubProps> = ({
 
                   <EquipacionClub
                     clubKey={clubActual.club_key}
-                    slug={slugActual}
                     coloresHex={clubActual.colores_hex}
                     coloresTexto={clubActual.colores_equipacion}
                     equipador={clubActual.equipador}

@@ -1,9 +1,11 @@
-import React from "react";
+import React, { useId } from "react";
+import { generarDisenoEquipacion } from "../engine/disenosEquipacion";
 import type { ColoresHexV2 } from "../engine/clubesV2";
 
 export interface EquipacionSVGProps {
   coloresHex: ColoresHexV2;
   nombreClub?: string;
+  identificadorClub?: string;
   equipador?: string;
   ancho?: number;
   alto?: number;
@@ -16,10 +18,16 @@ export interface EquipacionSVGProps {
 export const EquipacionSVG: React.FC<EquipacionSVGProps> = ({
   coloresHex,
   nombreClub,
+  identificadorClub,
   equipador,
   ancho = 128,
   alto = 148,
 }) => {
+  const idReact = useId();
+  const idClipCamiseta = `camiseta-${idReact.replace(/:/g, "")}`;
+  const diseno = generarDisenoEquipacion(
+    identificadorClub ?? nombreClub ?? "club",
+  );
   const {
     camiseta_principal: principal,
     camiseta_secundario: secundario,
@@ -30,6 +38,9 @@ export const EquipacionSVG: React.FC<EquipacionSVGProps> = ({
   const titulo = nombreClub
     ? `Equipación de ${nombreClub}`
     : "Equipación del club";
+  const celdasRayas = diseno.numeroRayas;
+  const anchoRayaVertical = Math.min(10, (52 / celdasRayas) * 0.62);
+  const altoRayaHorizontal = Math.min(9, (56 / celdasRayas) * 0.58);
 
   return (
     <div
@@ -48,10 +59,16 @@ export const EquipacionSVG: React.FC<EquipacionSVGProps> = ({
         {/* Sombra suave de base */}
         <ellipse cx="60" cy="134" rx="28" ry="4" fill="rgba(10,36,62,0.18)" />
 
+        <defs>
+          <clipPath id={idClipCamiseta}>
+            <path d="M34 16 L46 12 Q60 22 74 12 L86 16 L86 72 Q60 76 34 72 Z" />
+          </clipPath>
+        </defs>
+
         {/* Camiseta: manga izquierda */}
         <path
           d="M34 18 L12 32 L22 50 L36 42 Z"
-          fill={secundario}
+          fill={diseno.detalleMangas === "secundarias" ? secundario : principal}
           stroke="#132a3e"
           strokeWidth="2.2"
           strokeLinejoin="round"
@@ -60,26 +77,95 @@ export const EquipacionSVG: React.FC<EquipacionSVGProps> = ({
         {/* Camiseta: manga derecha */}
         <path
           d="M86 18 L108 32 L98 50 L84 42 Z"
-          fill={secundario}
+          fill={diseno.detalleMangas === "secundarias" ? secundario : principal}
           stroke="#132a3e"
           strokeWidth="2.2"
           strokeLinejoin="round"
         />
 
-        {/* Camiseta: cuerpo principal */}
+        {diseno.detalleMangas === "hombros" && (
+          <>
+            <path d="M34 20 L20 29 L24 35 L38 27 Z" fill={secundario} />
+            <path d="M86 20 L100 29 L96 35 L82 27 Z" fill={secundario} />
+          </>
+        )}
+
+        {diseno.detalleMangas === "puños" && (
+          <>
+            <path
+              d="M16 38 L23 48"
+              stroke={secundario}
+              strokeWidth="3"
+              strokeLinecap="round"
+            />
+            <path
+              d="M104 38 L97 48"
+              stroke={secundario}
+              strokeWidth="3"
+              strokeLinecap="round"
+            />
+          </>
+        )}
+
+        {/* Base y patrón simétrico de la camiseta */}
         <path
           d="M34 16 L46 12 Q60 22 74 12 L86 16 L86 72 Q60 76 34 72 Z"
           fill={principal}
+        />
+
+        <g clipPath={`url(#${idClipCamiseta})`} fill={secundario}>
+          {diseno.patron === "franja-central" && (
+            <rect x="51" y="10" width="18" height="66" />
+          )}
+          {(diseno.patron === "rayas-verticales" ||
+            diseno.patron === "rayas-finas") &&
+            Array.from({ length: celdasRayas }, (_, indice) => {
+              const anchoCelda = 52 / celdasRayas;
+              const ancho =
+                diseno.patron === "rayas-finas"
+                  ? 2.5
+                  : anchoRayaVertical;
+              const x =
+                34 + indice * anchoCelda + (anchoCelda - ancho) / 2;
+              return (
+                <rect
+                  key={`vertical-${indice}`}
+                  x={x}
+                  y="10"
+                  width={ancho}
+                  height="66"
+                />
+              );
+            })}
+          {diseno.patron === "rayas-horizontales" &&
+            Array.from({ length: celdasRayas }, (_, indice) => {
+              const altoCelda = 56 / celdasRayas;
+              const y =
+                16 + indice * altoCelda + (altoCelda - altoRayaHorizontal) / 2;
+              return (
+                <rect
+                  key={`horizontal-${indice}`}
+                  x="30"
+                  y={y}
+                  width="60"
+                  height={altoRayaHorizontal}
+                />
+              );
+            })}
+          {diseno.patron === "paneles-laterales" && (
+            <>
+              <rect x="34" y="10" width="10" height="66" />
+              <rect x="76" y="10" width="10" height="66" />
+            </>
+          )}
+        </g>
+
+        <path
+          d="M34 16 L46 12 Q60 22 74 12 L86 16 L86 72 Q60 76 34 72 Z"
+          fill="none"
           stroke="#132a3e"
           strokeWidth="2.2"
           strokeLinejoin="round"
-        />
-
-        {/* Franja central vertical secundaria */}
-        <path
-          d="M50 18 Q60 24 70 18 L70 73 Q60 75 50 73 Z"
-          fill={secundario}
-          opacity="0.92"
         />
 
         {/* Detalle de cuello */}
@@ -96,26 +182,6 @@ export const EquipacionSVG: React.FC<EquipacionSVGProps> = ({
           stroke="#eef5fb"
           strokeWidth="1.5"
           strokeLinecap="round"
-        />
-
-        {/* Puños de mangas */}
-        <line
-          x1="14"
-          y1="34"
-          x2="23"
-          y2="48"
-          stroke="#132a3e"
-          strokeWidth="1.4"
-          opacity="0.5"
-        />
-        <line
-          x1="106"
-          y1="34"
-          x2="97"
-          y2="48"
-          stroke="#132a3e"
-          strokeWidth="1.4"
-          opacity="0.5"
         />
 
         {/* Reflejo cristal sutil sobre la camiseta */}
