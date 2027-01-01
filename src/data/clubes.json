@@ -3913,5 +3913,356 @@
     "estrellas": 1,
     "escudo": "",
     "curiosidades": []
+  },
+  {
+    "id": "liceo-cd-cultural-de-alanis",
+    "club_key": "Liceo CD Cultural de Alanís",
+    "nombre_oficial_completo": "Liceo Club Deportivo Cultural de Alanís",
+    "municipio": "Alanís",
+    "barrio_distrito_pedania": null,
+    "comarca": "Sierra Norte de Sevilla",
+    "presidente": "Avelino Pimpampum Abascal",
+    "estadio": {
+      "id": "campo-municipal-de-alanis",
+      "nombre": "Campo Municipal de Alanís",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F6D826",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Givova",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-einstein-pino-montano",
+    "club_key": "CD Einstein-Pino Montano",
+    "nombre_oficial_completo": "Club Deportivo Einstein-Pino Montano",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Pino Montano",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Bernarda Chafarrinón Baena",
+    "estadio": {
+      "id": "instalaciones-deportivas-miraflores",
+      "nombre": "Instalaciones Deportivas Miraflores",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#95C694",
+      "camiseta_secundario": "#2F3470",
+      "pantalon": "#2F3470",
+      "medias": "#95C694"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_einstein_pino_montano.png",
+    "curiosidades": []
+  },
+  {
+    "id": "cfp-alcosa",
+    "club_key": "CFP Alcosa",
+    "nombre_oficial_completo": "Club de Fútbol Polideportivo Alcosa",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Parque Alcosa",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Cirilo Galopín Carpio",
+    "estadio": {
+      "id": "centro-deportivo-alcosa",
+      "nombre": "Centro Deportivo Alcosa",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#F7F61F",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#F7F61F"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "aa-vv-centro-historico",
+    "club_key": "AA.VV. Centro Histórico",
+    "nombre_oficial_completo": "Asociación de Vecinos Centro Histórico",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "San Pablo",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Damiana Zanganería Donoso",
+    "estadio": {
+      "id": "centro-deportivo-santa-justa",
+      "nombre": "Centro Deportivo Santa Justa",
+      "foto": "",
+      "aforo": 200,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#008847",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#008847",
+      "medias": "#FFFFFF"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-cc-atletico-union-70",
+    "club_key": "CD CC Atlético Unión 70",
+    "nombre_oficial_completo": "Club Deportivo Centro Cultural Atlético Unión 70",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Amate",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Emeterio Capirotes Eslava",
+    "estadio": {
+      "id": "centro-deportivo-union-70",
+      "nombre": "Centro Deportivo Unión 70",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#BB041B",
+      "camiseta_secundario": "#0D44E5",
+      "pantalon": "#BB041B",
+      "medias": "#0D44E5"
+    },
+    "equipador": "Adidas",
+    "estado": "Histórico",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_cc_atletico_union_70.png",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-la-union",
+    "club_key": "CD La Unión",
+    "nombre_oficial_completo": "Club Deportivo La Unión",
+    "municipio": "Tocina",
+    "barrio_distrito_pedania": null,
+    "comarca": "Vega del Guadalquivir",
+    "presidente": "Gaudencio Tarugo Godoy",
+    "estadio": {
+      "id": "campo-de-futbol-municipal-la-union",
+      "nombre": "Campo de Fútbol Municipal La Unión",
+      "foto": "",
+      "aforo": 100,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#284AA1",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#284AA1"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-buhaira",
+    "club_key": "CD Buhaira",
+    "nombre_oficial_completo": "La Buhaira Club de Fútbol",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "La Buhaira",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Heliodora Morondanga Hinojosa",
+    "estadio": {
+      "id": "campo-de-futbol-la-buhaira",
+      "nombre": "Campo de Fútbol La Buhaira",
+      "foto": "",
+      "aforo": 200,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#81817F",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#FFFFFF",
+      "medias": "#81817F"
+    },
+    "equipador": "Kappa",
+    "estado": "Histórico",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_buhaira.png",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-recreativo-su-eminencia",
+    "club_key": "Recreativo Su Eminencia",
+    "nombre_oficial_completo": "Club Deportivo Recreativo Su Eminencia",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Su Eminencia",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Inocencio Badulaque Iniesta",
+    "estadio": {
+      "id": "centro-deportivo-su-eminencia",
+      "nombre": "Centro Deportivo Su Eminencia",
+      "foto": "",
+      "aforo": 300,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FE0101",
+      "camiseta_secundario": "#000000",
+      "pantalon": "#000000",
+      "medias": "#000000"
+    },
+    "equipador": "Kappa",
+    "estado": "Histórico",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "castillo-cf",
+    "club_key": "Castillo CF",
+    "nombre_oficial_completo": "Castillo Club de Fútbol",
+    "municipio": "El Castillo de las Guardas",
+    "barrio_distrito_pedania": null,
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Jovita Chirigota Jodar",
+    "estadio": {
+      "id": "estadio-municipal-el-castillo-de-las-guardas",
+      "nombre": "Estadio Municipal El Castillo de las Guardas",
+      "foto": "",
+      "aforo": 1000,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#059904",
+      "camiseta_secundario": "#FFFFFF",
+      "pantalon": "#000000",
+      "medias": "#059904"
+    },
+    "equipador": "Joma",
+    "estado": "Histórico",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "puebla-de-cazalla-cf",
+    "club_key": "Puebla de Cazalla CF",
+    "nombre_oficial_completo": "Puebla de Cazalla Club de Fútbol",
+    "municipio": "La Puebla de Cazalla",
+    "barrio_distrito_pedania": null,
+    "comarca": "Campiña de Morón y Marchena",
+    "presidente": "Ladislao Rapapolvo Lobera",
+    "estadio": {
+      "id": "estadio-municipal-las-palomas",
+      "nombre": "Campo Municipal Las Palomas",
+      "foto": "",
+      "aforo": 300,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#EB1C22",
+      "pantalon": "#000092",
+      "medias": "#EB1C22"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 1,
+    "escudo": "",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-sevilla-3000",
+    "club_key": "CD Sevilla 3000",
+    "nombre_oficial_completo": "Club Deportivo Sevilla 3000",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Las Tres Mil Viviendas",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Máxima Zampatortas Marquina",
+    "estadio": {
+      "id": "imd-centro-deportivo-sevilla-3000",
+      "nombre": "IMD Centro Deportivo Sevilla 3000",
+      "foto": "",
+      "aforo": 400,
+      "inventado": false
+    },
+    "colores_hex": {
+      "camiseta_principal": "#9E0105",
+      "camiseta_secundario": "#E8D60D",
+      "pantalon": "#1E7ED8",
+      "medias": "#1E7ED8"
+    },
+    "equipador": "Joma",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_sevilla_3000.png",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-naque",
+    "club_key": "CD Ñaque",
+    "nombre_oficial_completo": "Asociación Cultural Recreativa Deportiva Ñaque",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "El Juncal",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Nepomuceno Truhán Noreña",
+    "estadio": {
+      "id": "imd-centro-deportivo-sevilla-3000",
+      "nombre": "IMD Centro Deportivo El Juncal",
+      "foto": "",
+      "aforo": 200,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0B48A7",
+      "pantalon": "#0B48A7",
+      "medias": "##0B48A7"
+    },
+    "equipador": "Adidas",
+    "estado": "Histórico",
+    "estrellas": 0.5,
+    "escudo": "sevilla-hispalis-imperial-futbol/public/img/escudos/cd_ñaque.png",
+    "curiosidades": []
+  },
+  {
+    "id": "cd-antonio-puerta",
+    "club_key": "CD Antonio Puerta",
+    "nombre_oficial_completo": "Club Deportivo Antonio Puerta",
+    "municipio": "Sevilla",
+    "barrio_distrito_pedania": "Nervión",
+    "comarca": "Comarca Metropolitana de Sevilla",
+    "presidente": "Olalla Cachondeo Ocaña",
+    "estadio": {
+      "id": "imd-centro-deportivo-nervion",
+      "nombre": "Centro Deportivo de Nervión",
+      "foto": "",
+      "aforo": 1200,
+      "inventado": true
+    },
+    "colores_hex": {
+      "camiseta_principal": "#FFFFFF",
+      "camiseta_secundario": "#0160A3",
+      "pantalon": "#FFFFFF",
+      "medias": "##0160A3"
+    },
+    "equipador": "Adidas",
+    "estado": "Activo",
+    "estrellas": 0.5,
+    "escudo": "",
+    "curiosidades": []
   }
 ]
